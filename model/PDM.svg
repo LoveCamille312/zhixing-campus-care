@@ -1,0 +1,1167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4120" height="2868" viewBox="0 0 4120 2868">
+<rect x="0" y="0" width="4120" height="2868" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="100" y="67" fill="#162F45" font-size="46" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">学业预警与帮扶平台</text>
+<text x="100" y="120" fill="#49647A" font-size="30" font-weight="400" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">物理数据模型   PDM      MySQL 8.0    InnoDB    utf8mb4      /      23 张表，122 个属性，34 个外键</text>
+<circle cx="2100" cy="60" r="10" fill="#22569D" stroke="none" stroke-width="1"/>
+<text x="2125" y="70" fill="#22569D" font-size="30" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">用户与组织</text>
+<circle cx="2412" cy="60" r="10" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="2437" y="70" fill="#006C65" font-size="30" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">指标与规则</text>
+<circle cx="2724" cy="60" r="10" fill="#A04916" stroke="none" stroke-width="1"/>
+<text x="2749" y="70" fill="#A04916" font-size="30" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">学业预警</text>
+<circle cx="3036" cy="60" r="10" fill="#6042A2" stroke="none" stroke-width="1"/>
+<text x="3061" y="70" fill="#6042A2" font-size="30" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">帮扶与审批</text>
+<circle cx="3348" cy="60" r="10" fill="#3F566C" stroke="none" stroke-width="1"/>
+<text x="3373" y="70" fill="#3F566C" font-size="30" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">消息与审计</text>
+<text x="2100" y="120" fill="#49647A" font-size="26" font-weight="400" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">P 主键　 F 外键　 U 唯一键成员　I 普通索引成员　? 可空</text>
+<polyline points="100,147 4020,147" stroke="#DCE5ED" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="relation-fk_scan_author" data-from="users" data-to="scans"><title>fk_scan_author   users → scans</title>
+<polyline points="2065.34,413.5 2065.34,201 395,201 395,413.5" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2065.34,413.5 2065.34,201 395,201 395,413.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2057.34,405.5 2073.34,405.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2057.34,398.5 2073.34,398.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="387,413.5 395,399.5 403,413.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="395" cy="392.5" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_snapshot_author" data-from="users" data-to="snapshots"><title>fk_snapshot_author   users → snapshots</title>
+<polyline points="1922,482.3 1841.48,482.3 1841.48,322.8 969,322.8 969,935" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1922,482.3 1841.48,482.3 1841.48,322.8 969,322.8 969,935" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1914,490.3 1914,474.3" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1907,490.3 1907,474.3" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="961,935 969,921 977,935" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="969" cy="914" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_student_user" data-from="users" data-to="students"><title>fk_student_user   users → students</title>
+<polyline points="1922,557.7 1841.48,557.7 1841.48,804.2 1606.14,804.2 1606.14,1039.5" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1922,557.7 1841.48,557.7 1841.48,804.2 1606.14,804.2 1606.14,1039.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1914,565.7 1914,549.7" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1907,565.7 1907,549.7" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1598.14,1031.5 1614.14,1031.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1606.14" cy="1018.5" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_student_class" data-from="classes" data-to="students"><title>fk_student_class   classes → students</title>
+<polyline points="1479.86,580.5 1479.86,1039.5" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1479.86,580.5 1479.86,1039.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1487.86,588.5 1471.86,588.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1487.86,595.5 1471.86,595.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1471.86,1039.5 1479.86,1025.5 1487.86,1039.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1479.86" cy="1018.5" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_audit_actor" data-from="users" data-to="audit_logs"><title>fk_audit_actor   users → audit_logs</title>
+<polyline points="2312,482.3 2496,482.3" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2312,482.3 2496,482.3" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2320,474.3 2320,490.3" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2327,474.3 2327,490.3" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2496,490.3 2482,482.3 2496,474.3" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="2475" cy="482.3" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_session_user" data-from="users" data-to="sessions"><title>fk_session_user   users → sessions</title>
+<polyline points="2266.24,413.5 2266.24,322.8 3265,322.8 3265,447.5" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2266.24,413.5 2266.24,322.8 3265,322.8 3265,447.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2258.24,405.5 2274.24,405.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2258.24,398.5 2274.24,398.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3257,447.5 3265,433.5 3273,447.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="3265" cy="426.5" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_review_admin" data-from="users" data-to="reviews"><title>fk_review_admin   users → reviews</title>
+<polyline points="2168.66,413.5 2168.66,201 3839,201 3839,1005" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2168.66,413.5 2168.66,201 3839,201 3839,1005" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2160.66,405.5 2176.66,405.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2160.66,398.5 2176.66,398.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3831,1005 3839,991 3847,1005" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="3839" cy="984" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_mentor_user" data-from="users" data-to="mentors"><title>fk_mentor_user   users → mentors</title>
+<polyline points="2312,557.7 2409.74,557.7 2409.74,705.6 3265,705.6 3265,1051" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2312,557.7 2409.74,557.7 2409.74,705.6 3265,705.6 3265,1051" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2320,549.7 2320,565.7" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2327,549.7 2327,565.7" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3257,1043 3273,1043" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="3265" cy="1030" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_assign_admin" data-from="users" data-to="assignments"><title>fk_assign_admin   users → assignments</title>
+<polyline points="2231.8,626.5 2231.8,792.6 2978,792.6 2978,1378.4 3155.94,1378.4 3155.94,1562" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2231.8,626.5 2231.8,792.6 2978,792.6 2978,1378.4 3155.94,1378.4 3155.94,1562" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2239.8,634.5 2223.8,634.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2239.8,641.5 2223.8,641.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3147.94,1562 3155.94,1548 3163.94,1562" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="3155.94" cy="1541" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_notice_user" data-from="users" data-to="notices"><title>fk_notice_user   users → notices</title>
+<polyline points="2117,626.5 2117,888.3 2691,888.3 2691,981.5" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2117,626.5 2117,888.3 2691,888.3 2691,981.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2125,634.5 2109,634.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2125,641.5 2109,641.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2683,981.5 2691,967.5 2699,981.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="2691" cy="960.5" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_event_actor" data-from="users" data-to="alert_events"><title>fk_event_actor   users → alert_events</title>
+<polyline points="2002.2,626.5 2002.2,1005" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2002.2,626.5 2002.2,1005" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2010.2,634.5 1994.2,634.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2010.2,641.5 1994.2,641.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1994.2,1005 2002.2,991 2010.2,1005" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="2002.2" cy="984" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_scan_term" data-from="terms" data-to="scans"><title>fk_scan_term   terms → scans</title>
+<polyline points="395,1016.5 395,626.5" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="395,1016.5 395,626.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="387,1008.5 403,1008.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="387,1001.5 403,1001.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="403,626.5 395,640.5 387,626.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="395" cy="647.5" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_hit_scan" data-from="scans" data-to="alert_matches"><title>fk_hit_scan   scans → alert_matches</title>
+<polyline points="200,520 79.3,520 79.3,1680 200,1680" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="200,520 79.3,520 79.3,1680 200,1680" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="192,528 192,512" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="185,528 185,512" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="200,1688 186,1680 200,1672" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="179" cy="1680" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_snapshot_term" data-from="terms" data-to="snapshots"><title>fk_snapshot_term   terms → snapshots</title>
+<polyline points="590,1100 774,1100" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="590,1100 774,1100" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="598,1092 598,1108" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="605,1092 605,1108" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="774,1108 760,1100 774,1092" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="753" cy="1100" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_alert_term" data-from="terms" data-to="alerts"><title>fk_alert_term   terms → alerts</title>
+<polyline points="395,1183.5 395,1471.2 1410.98,1471.2 1410.98,1515" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="395,1183.5 395,1471.2 1410.98,1471.2 1410.98,1515" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="403,1191.5 387,1191.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="403,1198.5 387,1198.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1402.98,1515 1410.98,1501 1418.98,1515" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1410.98" cy="1494" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_alert_snapshot" data-from="snapshots" data-to="alerts"><title>fk_alert_snapshot   snapshots → alerts</title>
+<polyline points="1043.62,1265 1043.62,1349.4 1502.82,1349.4 1502.82,1515" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1043.62,1265 1043.62,1349.4 1502.82,1349.4 1502.82,1515" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1051.62,1273 1035.62,1273" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1051.62,1280 1035.62,1280" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1494.82,1507 1510.82,1507" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1502.82" cy="1494" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_hit_snapshot" data-from="snapshots" data-to="alert_matches"><title>fk_hit_snapshot   snapshots → alert_matches</title>
+<polyline points="894.38,1265 894.38,1639.4 590,1639.4" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="894.38,1265 894.38,1639.4 590,1639.4" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="902.38,1273 886.38,1273" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="902.38,1280 886.38,1280" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="590,1631.4 604,1639.4 590,1647.4" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="611" cy="1639.4" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_snapshot_student" data-from="students" data-to="snapshots"><title>fk_snapshot_student   students → snapshots</title>
+<polyline points="1348,1100 1164,1100" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1348,1100 1164,1100" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1340,1108 1340,1092" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1333,1108 1333,1092" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1164,1092 1178,1100 1164,1108" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1185" cy="1100" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_alert_student" data-from="students" data-to="alerts"><title>fk_alert_student   students → alerts</title>
+<polyline points="1594.66,1160.5 1594.66,1515" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1594.66,1160.5 1594.66,1515" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1602.66,1168.5 1586.66,1168.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1602.66,1175.5 1586.66,1175.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1586.66,1515 1594.66,1501 1602.66,1515" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1594.66" cy="1494" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_event_alert" data-from="alerts" data-to="alert_events"><title>fk_event_alert   alerts → alert_events</title>
+<polyline points="1686.5,1515 1686.5,1349.4 2002.2,1349.4 2002.2,1195" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1686.5,1515 1686.5,1349.4 2002.2,1349.4 2002.2,1195" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1678.5,1507 1694.5,1507" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1678.5,1500 1694.5,1500" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2010.2,1195 2002.2,1209 1994.2,1195" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="2002.2" cy="1216" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_notice_alert" data-from="alerts" data-to="notices"><title>fk_notice_alert   alerts → notices</title>
+<polyline points="1738,1639.4 2691,1639.4 2691,1218.5" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1738,1639.4 2691,1639.4 2691,1218.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1746,1631.4 1746,1647.4" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1753,1631.4 1753,1647.4" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2699,1218.5 2691,1232.5 2683,1218.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="2691" cy="1239.5" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_assign_alert" data-from="alerts" data-to="assignments"><title>fk_assign_alert   alerts → assignments</title>
+<polyline points="1738,1720.6 3070,1720.6" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1738,1720.6 3070,1720.6" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1746,1712.6 1746,1728.6" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1753,1712.6 1753,1728.6" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3062,1728.6 3062,1712.6" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="3049" cy="1720.6" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_hit_alert" data-from="alerts" data-to="alert_matches"><title>fk_hit_alert   alerts → alert_matches</title>
+<polyline points="1348,1720.6 590,1720.6" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1348,1720.6 590,1720.6" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1340,1728.6 1340,1712.6" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1333,1728.6 1333,1712.6" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="590,1712.6 604,1720.6 590,1728.6" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="611" cy="1720.6" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_alert_level" data-from="levels" data-to="alerts"><title>fk_alert_level   levels → alerts</title>
+<polyline points="1164,2190.4 1543,2190.4 1543,1845" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1164,2190.4 1543,2190.4 1543,1845" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1172,2182.4 1172,2198.4" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1179,2182.4 1179,2198.4" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1551,1845 1543,1859 1535,1845" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1543" cy="1866" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_rule_level" data-from="levels" data-to="rules"><title>fk_rule_level   levels → rules</title>
+<polyline points="774,2190.4 590,2190.4" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="774,2190.4 590,2190.4" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="766,2198.4 766,2182.4" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="759,2198.4 759,2182.4" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="590,2182.4 604,2190.4 590,2198.4" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="611" cy="2190.4" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_condition_rule" data-from="rules" data-to="rule_conditions"><title>fk_condition_rule   rules → rule_conditions</title>
+<polyline points="395,2285.4 395,2573.2 774,2573.2" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="395,2285.4 395,2573.2 774,2573.2" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="403,2293.4 387,2293.4" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="403,2300.4 387,2300.4" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="774,2581.2 760,2573.2 774,2565.2" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="753" cy="2573.2" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_condition_metric" data-from="indicators" data-to="rule_conditions"><title>fk_condition_metric   indicators → rule_conditions</title>
+<polyline points="1348,2573.2 1164,2573.2" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1348,2573.2 1164,2573.2" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1340,2581.2 1340,2565.2" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1333,2581.2 1333,2565.2" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1164,2565.2 1178,2573.2 1164,2581.2" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1185" cy="2573.2" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_hit_rule" data-from="rules" data-to="alert_matches"><title>fk_hit_rule   rules → alert_matches</title>
+<polyline points="395,2095.4 395,1787" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="395,2095.4 395,1787" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="387,2087.4 403,2087.4" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="387,2080.4 403,2080.4" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="403,1787 395,1801 387,1787" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="395" cy="1808" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_assign_mentor" data-from="mentors" data-to="assignments"><title>fk_assign_mentor   mentors → assignments</title>
+<polyline points="3265,1149 3265,1562" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3265,1149 3265,1562" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3273,1157 3257,1157" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3273,1164 3257,1164" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3257,1562 3265,1548 3273,1562" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="3265" cy="1541" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_eval_assignment" data-from="assignments" data-to="evaluations"><title>fk_eval_assignment   assignments → evaluations</title>
+<polyline points="3460,1680 3644,1680" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3460,1680 3644,1680" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3468,1672 3468,1688" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3475,1672 3475,1688" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3644,1688 3630,1680 3644,1672" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="3623" cy="1680" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_review_eval" data-from="evaluations" data-to="reviews"><title>fk_review_eval   evaluations → reviews</title>
+<polyline points="3839,1596.5 3839,1195" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3839,1596.5 3839,1195" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3831,1588.5 3847,1588.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3831,1581.5 3847,1581.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3847,1203 3831,1203" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="3839" cy="1216" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_assign_measure" data-from="measures" data-to="assignments"><title>fk_assign_measure   measures → assignments</title>
+<polyline points="2691,2321.2 2691,1999 3150.2,1999 3150.2,1798" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2691,2321.2 2691,1999 3150.2,1999 3150.2,1798" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2683,2313.2 2699,2313.2" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="2683,2306.2 2699,2306.2" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3158.2,1798 3150.2,1812 3142.2,1798" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="3150.2" cy="1819" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_record_assignment" data-from="assignments" data-to="records"><title>fk_record_assignment   assignments → records</title>
+<polyline points="3265,1798 3265,2286.7" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3265,1798 3265,2286.7" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3273,1806 3257,1806" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3273,1813 3257,1813" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3257,2286.7 3265,2272.7 3273,2286.7" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="3265" cy="2265.7" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_feedback_assignment" data-from="assignments" data-to="feedback"><title>fk_feedback_assignment   assignments → feedback</title>
+<polyline points="3379.8,1798 3379.8,1999 3839,1999 3839,2286.7" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3379.8,1798 3379.8,1999 3839,1999 3839,2286.7" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3387.8,1806 3371.8,1806" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3387.8,1813 3371.8,1813" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="3831,2286.7 3839,2272.7 3847,2286.7" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="3839" cy="2265.7" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<rect x="1205.17" y="186" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1230.17" y="208" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">发起</text>
+<rect x="1380.24" y="307.8" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1405.24" y="329.8" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">录入</text>
+<rect x="1698.81" y="789.2" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1723.81" y="811.2" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">对应</text>
+<rect x="1454.86" y="795" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1479.86" y="817" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">包含</text>
+<rect x="2379" y="467.3" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="2404" y="489.3" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">记录</text>
+<rect x="2740.62" y="307.8" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="2765.62" y="329.8" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">建立</text>
+<rect x="2978.83" y="186" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="3003.83" y="208" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">审批</text>
+<rect x="2812.37" y="690.6" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="2837.37" y="712.6" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">对应</text>
+<rect x="2579.9" y="777.6" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="2604.9" y="799.6" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">派发</text>
+<rect x="2379" y="873.3" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="2404" y="895.3" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">接收</text>
+<rect x="1977.2" y="800.75" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="2002.2" y="822.75" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">操作</text>
+<rect x="370" y="806.5" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="395" y="828.5" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">包含</text>
+<rect x="54.3" y="1085" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="79.3" y="1107" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">产生</text>
+<rect x="657" y="1085" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="682" y="1107" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">归档</text>
+<rect x="624" y="1456.2" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="649" y="1478.2" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">涵盖</text>
+<rect x="1248.22" y="1334.4" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1273.22" y="1356.4" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">定级</text>
+<rect x="717.19" y="1624.4" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="742.19" y="1646.4" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">取证</text>
+<rect x="1231" y="1085" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1256" y="1107" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">具有</text>
+<rect x="1569.66" y="1322.75" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1594.66" y="1344.75" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">关联</text>
+<rect x="1819.35" y="1334.4" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1844.35" y="1356.4" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">记载</text>
+<rect x="2189.5" y="1624.4" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="2214.5" y="1646.4" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">触发</text>
+<rect x="2379" y="1705.6" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="2404" y="1727.6" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">安排</text>
+<rect x="944" y="1705.6" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="969" y="1727.6" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">追溯</text>
+<rect x="1328.5" y="2175.4" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1353.5" y="2197.4" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">标识</text>
+<rect x="657" y="2175.4" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="682" y="2197.4" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">定义</text>
+<rect x="559.5" y="2558.2" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="584.5" y="2580.2" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">包含</text>
+<rect x="1231" y="2558.2" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1256" y="2580.2" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">限定</text>
+<rect x="370" y="1926.2" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="395" y="1948.2" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">命中</text>
+<rect x="3240" y="1340.5" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="3265" y="1362.5" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">承接</text>
+<rect x="3527" y="1665" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="3552" y="1687" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">评估</text>
+<rect x="3814" y="1380.75" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="3839" y="1402.75" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">送审</text>
+<rect x="2895.6" y="1984" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="2920.6" y="2006" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">用于</text>
+<rect x="3240" y="2027.35" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="3265" y="2049.35" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">跟踪</text>
+<rect x="3584.4" y="1984" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="3609.4" y="2006" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">反馈</text>
+<g id="entity-scans" data-key="scans"><title>扫描批次  记录每次批量判定的发起人、学期、扫描人数、新增数和升级数。</title>
+<rect x="200" y="413.5" width="390" height="213" rx="8" fill="#FFFFFF" stroke="#D49C65" stroke-width="2"/>
+<rect x="200" y="413.5" width="390" height="42" rx="8" fill="#A04916" stroke="none" stroke-width="1"/>
+<rect x="200" y="433.5" width="390" height="22" rx="0" fill="#A04916" stroke="none" stroke-width="1"/>
+<text x="213" y="441.5" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">扫描批次</text>
+<text x="577" y="441.5" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">scans</text>
+<g data-field="id"><title>批次号　INT AUTO_INCREMENT PRIMARY KEY</title>
+<text x="213" y="476.5" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">P</text>
+<text x="256" y="476.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="578" y="476.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="202" y="482.5" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="term_id"><title>学期号　INT NOT NULL</title>
+<text x="213" y="499.5" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="256" y="499.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">term_id</text>
+<text x="578" y="499.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<g data-field="created_by"><title>发起人　INT NOT NULL</title>
+<text x="213" y="522.5" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="256" y="522.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">created_by</text>
+<text x="578" y="522.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="202" y="528.5" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="total"><title>扫描人数　INT NOT NULL DEFAULT 0</title>
+<text x="256" y="545.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">total</text>
+<text x="578" y="545.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<g data-field="created"><title>新增数　INT NOT NULL DEFAULT 0</title>
+<text x="256" y="568.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">created</text>
+<text x="578" y="568.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="202" y="574.5" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="upgraded"><title>升级数　INT NOT NULL DEFAULT 0</title>
+<text x="256" y="591.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">upgraded</text>
+<text x="578" y="591.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<g data-field="created_at"><title>执行时间　DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP</title>
+<text x="256" y="614.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">created_at</text>
+<text x="578" y="614.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DATETIME</text>
+</g>
+</g>
+<g id="entity-classes" data-key="classes"><title>行政班  行政班是学生分组和统计的基础。</title>
+<rect x="1348" y="459.5" width="390" height="121" rx="8" fill="#FFFFFF" stroke="#83ACD9" stroke-width="2"/>
+<rect x="1348" y="459.5" width="390" height="42" rx="8" fill="#22569D" stroke="none" stroke-width="1"/>
+<rect x="1348" y="479.5" width="390" height="22" rx="0" fill="#22569D" stroke="none" stroke-width="1"/>
+<text x="1361" y="487.5" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">行政班</text>
+<text x="1725" y="487.5" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">classes</text>
+<g data-field="id"><title>班级号　INT AUTO_INCREMENT PRIMARY KEY</title>
+<text x="1361" y="522.5" fill="#22569D" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">P</text>
+<text x="1404" y="522.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="1726" y="522.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="1350" y="528.5" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="name"><title>班级名称　VARCHAR(60) NOT NULL UNIQUE</title>
+<text x="1361" y="545.5" fill="#22569D" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">U</text>
+<text x="1404" y="545.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">name</text>
+<text x="1726" y="545.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(60)</text>
+</g>
+<g data-field="entry_year"><title>入学年　SMALLINT NOT NULL</title>
+<text x="1404" y="568.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">entry_year</text>
+<text x="1726" y="568.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">SMALLINT</text>
+</g>
+</g>
+<g id="entity-users" data-key="users"><title>用户  管理员、学生和帮扶人共用登录身份。角色与启用标记控制权限。</title>
+<rect x="1922" y="413.5" width="390" height="213" rx="8" fill="#FFFFFF" stroke="#83ACD9" stroke-width="2"/>
+<rect x="1922" y="413.5" width="390" height="42" rx="8" fill="#22569D" stroke="none" stroke-width="1"/>
+<rect x="1922" y="433.5" width="390" height="22" rx="0" fill="#22569D" stroke="none" stroke-width="1"/>
+<text x="1935" y="441.5" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">用户</text>
+<text x="2299" y="441.5" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">users</text>
+<g data-field="id"><title>用户号　INT AUTO_INCREMENT PRIMARY KEY</title>
+<text x="1935" y="476.5" fill="#22569D" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">P</text>
+<text x="1978" y="476.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="2300" y="476.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="1924" y="482.5" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="username"><title>登录名　VARCHAR(40) NOT NULL UNIQUE</title>
+<text x="1935" y="499.5" fill="#22569D" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">U</text>
+<text x="1978" y="499.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">username</text>
+<text x="2300" y="499.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(40)</text>
+</g>
+<g data-field="password_hash"><title>加盐密码哈希　VARCHAR(180) NOT NULL</title>
+<text x="1978" y="522.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">password_hash</text>
+<text x="2300" y="522.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(180)</text>
+</g>
+<rect x="1924" y="528.5" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="name"><title>姓名　VARCHAR(40) NOT NULL</title>
+<text x="1978" y="545.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">name</text>
+<text x="2300" y="545.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(40)</text>
+</g>
+<g data-field="role"><title>角色　ENUM(&#x27;admin&#x27;,&#x27;mentor&#x27;,&#x27;student&#x27;) NOT NULL</title>
+<text x="1978" y="568.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">role</text>
+<text x="2300" y="568.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">ENUM</text>
+</g>
+<rect x="1924" y="574.5" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="enabled"><title>是否启用　BOOLEAN NOT NULL DEFAULT TRUE</title>
+<text x="1978" y="591.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">enabled</text>
+<text x="2300" y="591.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">BOOLEAN</text>
+</g>
+<g data-field="created_at"><title>创建时间　DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP</title>
+<text x="1978" y="614.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">created_at</text>
+<text x="2300" y="614.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DATETIME</text>
+</g>
+</g>
+<g id="entity-audit_logs" data-key="audit_logs"><title>操作审计  保留跨业务操作的执行人、发生时间和变更摘要。</title>
+<rect x="2496" y="436.5" width="390" height="167" rx="8" fill="#FFFFFF" stroke="#9AAEBF" stroke-width="2"/>
+<rect x="2496" y="436.5" width="390" height="42" rx="8" fill="#3F566C" stroke="none" stroke-width="1"/>
+<rect x="2496" y="456.5" width="390" height="22" rx="0" fill="#3F566C" stroke="none" stroke-width="1"/>
+<text x="2509" y="464.5" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">操作审计</text>
+<text x="2873" y="464.5" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">audit_logs</text>
+<g data-field="id"><title>日志号　INT AUTO_INCREMENT PRIMARY KEY</title>
+<text x="2509" y="499.5" fill="#3F566C" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">P</text>
+<text x="2552" y="499.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="2874" y="499.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="2498" y="505.5" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="actor_id"><title>操作人　INT NOT NULL</title>
+<text x="2509" y="522.5" fill="#3F566C" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="2552" y="522.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">actor_id</text>
+<text x="2874" y="522.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<g data-field="action"><title>操作名称　VARCHAR(60) NOT NULL</title>
+<text x="2552" y="545.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">action</text>
+<text x="2874" y="545.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(60)</text>
+</g>
+<rect x="2498" y="551.5" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="detail"><title>变更摘要　VARCHAR(800) NOT NULL</title>
+<text x="2552" y="568.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">detail</text>
+<text x="2874" y="568.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(800)</text>
+</g>
+<g data-field="created_at"><title>写入时间　DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP</title>
+<text x="2552" y="591.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">created_at</text>
+<text x="2874" y="591.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DATETIME</text>
+</g>
+</g>
+<g id="entity-sessions" data-key="sessions"><title>登录会话  仅保存会话令牌的摘要，过期或失效后拒绝访问。</title>
+<rect x="3070" y="447.5" width="390" height="145" rx="8" fill="#FFFFFF" stroke="#9AAEBF" stroke-width="2"/>
+<rect x="3070" y="447.5" width="390" height="42" rx="8" fill="#3F566C" stroke="none" stroke-width="1"/>
+<rect x="3070" y="467.5" width="390" height="22" rx="0" fill="#3F566C" stroke="none" stroke-width="1"/>
+<text x="3083" y="475.5" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">登录会话</text>
+<text x="3447" y="475.5" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">sessions</text>
+<g data-field="token_hash"><title>会话令牌摘要　CHAR(64) PRIMARY KEY</title>
+<text x="3083" y="510.5" fill="#3F566C" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">P</text>
+<text x="3126" y="510.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">token_hash</text>
+<text x="3448" y="510.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">CHAR(64)</text>
+</g>
+<rect x="3072" y="516.5" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="user_id"><title>用户号　INT NOT NULL</title>
+<text x="3083" y="533.5" fill="#3F566C" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="3126" y="533.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">user_id</text>
+<text x="3448" y="533.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<g data-field="expires_at"><title>过期时间　DATETIME NOT NULL</title>
+<text x="3083" y="556.5" fill="#3F566C" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">I</text>
+<text x="3126" y="556.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">expires_at</text>
+<text x="3448" y="556.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DATETIME</text>
+</g>
+<rect x="3072" y="562.5" width="386" height="23" rx="0" fill="#F0F4F8" stroke="none" stroke-width="1"/>
+<text x="3082" y="579.5" fill="#3F566C" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">I (expires_at)</text>
+</g>
+<g id="entity-terms" data-key="terms"><title>学期  当前学期标志为 1，历史学期为 NULL。唯一约束允许至多一个当前学期。</title>
+<rect x="200" y="1016.5" width="390" height="167" rx="8" fill="#FFFFFF" stroke="#58AB9E" stroke-width="2"/>
+<rect x="200" y="1016.5" width="390" height="42" rx="8" fill="#006C65" stroke="none" stroke-width="1"/>
+<rect x="200" y="1036.5" width="390" height="22" rx="0" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="213" y="1044.5" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">学期</text>
+<text x="577" y="1044.5" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">terms</text>
+<g data-field="id"><title>学期号　INT AUTO_INCREMENT PRIMARY KEY</title>
+<text x="213" y="1079.5" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">P</text>
+<text x="256" y="1079.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="578" y="1079.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="202" y="1085.5" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="name"><title>学期名称　VARCHAR(40) NOT NULL UNIQUE</title>
+<text x="213" y="1102.5" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">U</text>
+<text x="256" y="1102.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">name</text>
+<text x="578" y="1102.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(40)</text>
+</g>
+<g data-field="start_date"><title>起始日期　DATE NOT NULL</title>
+<text x="256" y="1125.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">start_date</text>
+<text x="578" y="1125.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DATE</text>
+</g>
+<rect x="202" y="1131.5" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="end_date"><title>截止日期　DATE NOT NULL</title>
+<text x="256" y="1148.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">end_date</text>
+<text x="578" y="1148.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DATE</text>
+</g>
+<g data-field="is_current"><title>当前为1，归档为空　BOOLEAN NULL UNIQUE</title>
+<text x="213" y="1171.5" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">U?</text>
+<text x="256" y="1171.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">is_current</text>
+<text x="578" y="1171.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">BOOLEAN</text>
+</g>
+</g>
+<g id="entity-snapshots" data-key="snapshots"><title>指标快照  按学生和学期追加版本，记录 GPA、挂科数、学分完成率与出勤率。</title>
+<rect x="774" y="935" width="390" height="330" rx="8" fill="#FFFFFF" stroke="#58AB9E" stroke-width="2"/>
+<rect x="774" y="935" width="390" height="42" rx="8" fill="#006C65" stroke="none" stroke-width="1"/>
+<rect x="774" y="955" width="390" height="22" rx="0" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="787" y="963" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">指标快照</text>
+<text x="1151" y="963" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">snapshots</text>
+<g data-field="id"><title>快照号　INT AUTO_INCREMENT PRIMARY KEY</title>
+<text x="787" y="998" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">PU</text>
+<text x="830" y="998" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="1152" y="998" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="776" y="1004" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="term_id"><title>学期号　INT NOT NULL</title>
+<text x="787" y="1021" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">FU</text>
+<text x="830" y="1021" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">term_id</text>
+<text x="1152" y="1021" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<g data-field="student_id"><title>学生号　INT NOT NULL</title>
+<text x="787" y="1044" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">FU</text>
+<text x="830" y="1044" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">student_id</text>
+<text x="1152" y="1044" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="776" y="1050" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="version"><title>学期内版本号　INT NOT NULL</title>
+<text x="787" y="1067" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">U</text>
+<text x="830" y="1067" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">version</text>
+<text x="1152" y="1067" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<g data-field="gpa"><title>平均绩点　DECIMAL(3,2) NOT NULL</title>
+<text x="830" y="1090" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">gpa</text>
+<text x="1152" y="1090" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DECIMAL(3,2)</text>
+</g>
+<rect x="776" y="1096" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="failed"><title>挂科数　SMALLINT NOT NULL</title>
+<text x="830" y="1113" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">failed</text>
+<text x="1152" y="1113" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">SMALLINT</text>
+</g>
+<g data-field="credits"><title>学分完成率百分数　DECIMAL(5,2) NOT NULL</title>
+<text x="830" y="1136" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">credits</text>
+<text x="1152" y="1136" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DECIMAL(5,2)</text>
+</g>
+<rect x="776" y="1142" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="attendance"><title>出勤率百分数　DECIMAL(5,2) NOT NULL</title>
+<text x="830" y="1159" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">attendance</text>
+<text x="1152" y="1159" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DECIMAL(5,2)</text>
+</g>
+<g data-field="created_by"><title>录入人　INT NOT NULL</title>
+<text x="787" y="1182" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="830" y="1182" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">created_by</text>
+<text x="1152" y="1182" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="776" y="1188" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="created_at"><title>采集时间　DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP</title>
+<text x="830" y="1205" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">created_at</text>
+<text x="1152" y="1205" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DATETIME</text>
+</g>
+<rect x="776" y="1211" width="386" height="23" rx="0" fill="#E6F6F1" stroke="none" stroke-width="1"/>
+<text x="786" y="1228" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">U (term_id, student_id, version)</text>
+<rect x="776" y="1235" width="386" height="23" rx="0" fill="#E6F6F1" stroke="none" stroke-width="1"/>
+<text x="786" y="1252" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">U (id, term_id, student_id)</text>
+</g>
+<g id="entity-students" data-key="students"><title>学生  复用用户主键，每位学生具有唯一学号，归属一个行政班。</title>
+<rect x="1348" y="1039.5" width="390" height="121" rx="8" fill="#FFFFFF" stroke="#83ACD9" stroke-width="2"/>
+<rect x="1348" y="1039.5" width="390" height="42" rx="8" fill="#22569D" stroke="none" stroke-width="1"/>
+<rect x="1348" y="1059.5" width="390" height="22" rx="0" fill="#22569D" stroke="none" stroke-width="1"/>
+<text x="1361" y="1067.5" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">学生</text>
+<text x="1725" y="1067.5" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">students</text>
+<g data-field="id"><title>学生用户号　INT PRIMARY KEY</title>
+<text x="1361" y="1102.5" fill="#22569D" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">PF</text>
+<text x="1404" y="1102.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="1726" y="1102.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="1350" y="1108.5" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="student_no"><title>学号　VARCHAR(20) NOT NULL UNIQUE</title>
+<text x="1361" y="1125.5" fill="#22569D" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">U</text>
+<text x="1404" y="1125.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">student_no</text>
+<text x="1726" y="1125.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(20)</text>
+</g>
+<g data-field="class_id"><title>班级号　INT NOT NULL</title>
+<text x="1361" y="1148.5" fill="#22569D" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="1404" y="1148.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">class_id</text>
+<text x="1726" y="1148.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+</g>
+<g id="entity-alert_events" data-key="alert_events"><title>预警事件  按发生时间记录单个预警案例的操作与说明。</title>
+<rect x="1922" y="1005" width="390" height="190" rx="8" fill="#FFFFFF" stroke="#D49C65" stroke-width="2"/>
+<rect x="1922" y="1005" width="390" height="42" rx="8" fill="#A04916" stroke="none" stroke-width="1"/>
+<rect x="1922" y="1025" width="390" height="22" rx="0" fill="#A04916" stroke="none" stroke-width="1"/>
+<text x="1935" y="1033" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">预警事件</text>
+<text x="2299" y="1033" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">alert_events</text>
+<g data-field="id"><title>事件号　INT AUTO_INCREMENT PRIMARY KEY</title>
+<text x="1935" y="1068" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">P</text>
+<text x="1978" y="1068" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="2300" y="1068" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="1924" y="1074" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="alert_id"><title>预警号　INT NOT NULL</title>
+<text x="1935" y="1091" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="1978" y="1091" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">alert_id</text>
+<text x="2300" y="1091" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<g data-field="actor_id"><title>操作人　INT NOT NULL</title>
+<text x="1935" y="1114" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="1978" y="1114" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">actor_id</text>
+<text x="2300" y="1114" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="1924" y="1120" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="action"><title>操作类型　VARCHAR(32) NOT NULL</title>
+<text x="1978" y="1137" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">action</text>
+<text x="2300" y="1137" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(32)</text>
+</g>
+<g data-field="detail"><title>事件详情　VARCHAR(800) NOT NULL</title>
+<text x="1978" y="1160" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">detail</text>
+<text x="2300" y="1160" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(800)</text>
+</g>
+<rect x="1924" y="1166" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="created_at"><title>发生时间　DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP</title>
+<text x="1978" y="1183" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">created_at</text>
+<text x="2300" y="1183" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DATETIME</text>
+</g>
+</g>
+<g id="entity-notices" data-key="notices"><title>站内通知  按用户保存预警相关消息，未读时已读时间为空。</title>
+<rect x="2496" y="981.5" width="390" height="237" rx="8" fill="#FFFFFF" stroke="#9AAEBF" stroke-width="2"/>
+<rect x="2496" y="981.5" width="390" height="42" rx="8" fill="#3F566C" stroke="none" stroke-width="1"/>
+<rect x="2496" y="1001.5" width="390" height="22" rx="0" fill="#3F566C" stroke="none" stroke-width="1"/>
+<text x="2509" y="1009.5" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">站内通知</text>
+<text x="2873" y="1009.5" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">notices</text>
+<g data-field="id"><title>通知号　INT AUTO_INCREMENT PRIMARY KEY</title>
+<text x="2509" y="1044.5" fill="#3F566C" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">P</text>
+<text x="2552" y="1044.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="2874" y="1044.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="2498" y="1050.5" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="user_id"><title>收件人　INT NOT NULL</title>
+<text x="2509" y="1067.5" fill="#3F566C" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="2552" y="1067.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">user_id</text>
+<text x="2874" y="1067.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<g data-field="alert_id"><title>关联预警号　INT NOT NULL</title>
+<text x="2509" y="1090.5" fill="#3F566C" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="2552" y="1090.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">alert_id</text>
+<text x="2874" y="1090.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="2498" y="1096.5" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="title"><title>通知标题　VARCHAR(80) NOT NULL</title>
+<text x="2552" y="1113.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">title</text>
+<text x="2874" y="1113.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(80)</text>
+</g>
+<g data-field="content"><title>通知正文　VARCHAR(800) NOT NULL</title>
+<text x="2552" y="1136.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">content</text>
+<text x="2874" y="1136.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(800)</text>
+</g>
+<rect x="2498" y="1142.5" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="read_at"><title>已读时间　DATETIME NULL</title>
+<text x="2509" y="1159.5" fill="#3F566C" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">I?</text>
+<text x="2552" y="1159.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">read_at</text>
+<text x="2874" y="1159.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DATETIME</text>
+</g>
+<g data-field="created_at"><title>发送时间　DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP</title>
+<text x="2509" y="1182.5" fill="#3F566C" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">I</text>
+<text x="2552" y="1182.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">created_at</text>
+<text x="2874" y="1182.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DATETIME</text>
+</g>
+<rect x="2498" y="1188.5" width="386" height="23" rx="0" fill="#F0F4F8" stroke="none" stroke-width="1"/>
+<text x="2508" y="1205.5" fill="#3F566C" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">I (read_at, created_at)</text>
+</g>
+<g id="entity-mentors" data-key="mentors"><title>帮扶人  复用用户主键，记录导师、学长或教师等类型。</title>
+<rect x="3070" y="1051" width="390" height="98" rx="8" fill="#FFFFFF" stroke="#83ACD9" stroke-width="2"/>
+<rect x="3070" y="1051" width="390" height="42" rx="8" fill="#22569D" stroke="none" stroke-width="1"/>
+<rect x="3070" y="1071" width="390" height="22" rx="0" fill="#22569D" stroke="none" stroke-width="1"/>
+<text x="3083" y="1079" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">帮扶人</text>
+<text x="3447" y="1079" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">mentors</text>
+<g data-field="id"><title>帮扶人用户号　INT PRIMARY KEY</title>
+<text x="3083" y="1114" fill="#22569D" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">PF</text>
+<text x="3126" y="1114" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="3448" y="1114" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="3072" y="1120" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="title"><title>帮扶人类型　VARCHAR(30) NOT NULL</title>
+<text x="3126" y="1137" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">title</text>
+<text x="3448" y="1137" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(30)</text>
+</g>
+</g>
+<g id="entity-reviews" data-key="reviews"><title>解除审批  每份评估至多对应一次审批，保留审批人、时间、决定和意见。</title>
+<rect x="3644" y="1005" width="390" height="190" rx="8" fill="#FFFFFF" stroke="#A58ED0" stroke-width="2"/>
+<rect x="3644" y="1005" width="390" height="42" rx="8" fill="#6042A2" stroke="none" stroke-width="1"/>
+<rect x="3644" y="1025" width="390" height="22" rx="0" fill="#6042A2" stroke="none" stroke-width="1"/>
+<text x="3657" y="1033" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">解除审批</text>
+<text x="4021" y="1033" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">reviews</text>
+<g data-field="id"><title>审批号　INT AUTO_INCREMENT PRIMARY KEY</title>
+<text x="3657" y="1068" fill="#6042A2" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">P</text>
+<text x="3700" y="1068" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="4022" y="1068" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="3646" y="1074" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="evaluation_id"><title>评估号　INT NOT NULL UNIQUE</title>
+<text x="3657" y="1091" fill="#6042A2" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">FU</text>
+<text x="3700" y="1091" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">evaluation_id</text>
+<text x="4022" y="1091" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<g data-field="reviewer_id"><title>审批人　INT NOT NULL</title>
+<text x="3657" y="1114" fill="#6042A2" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="3700" y="1114" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">reviewer_id</text>
+<text x="4022" y="1114" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="3646" y="1120" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="decision"><title>审批决定　ENUM(&#x27;approve&#x27;,&#x27;reject&#x27;) NOT NULL</title>
+<text x="3700" y="1137" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">decision</text>
+<text x="4022" y="1137" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">ENUM</text>
+</g>
+<g data-field="comment"><title>审批意见　VARCHAR(500) NOT NULL</title>
+<text x="3700" y="1160" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">comment</text>
+<text x="4022" y="1160" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(500)</text>
+</g>
+<rect x="3646" y="1166" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="created_at"><title>审批时间　DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP</title>
+<text x="3700" y="1183" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">created_at</text>
+<text x="4022" y="1183" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DATETIME</text>
+</g>
+</g>
+<g id="entity-alert_matches" data-key="alert_matches"><title>命中依据  关联批次、规则、快照与预警单。证据保留当次规则内容，供事后复核。</title>
+<rect x="200" y="1573" width="390" height="214" rx="8" fill="#FFFFFF" stroke="#D49C65" stroke-width="2"/>
+<rect x="200" y="1573" width="390" height="42" rx="8" fill="#A04916" stroke="none" stroke-width="1"/>
+<rect x="200" y="1593" width="390" height="22" rx="0" fill="#A04916" stroke="none" stroke-width="1"/>
+<text x="213" y="1601" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">命中依据</text>
+<text x="577" y="1601" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">alert_matches</text>
+<g data-field="id"><title>命中号　INT AUTO_INCREMENT PRIMARY KEY</title>
+<text x="213" y="1636" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">P</text>
+<text x="256" y="1636" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="578" y="1636" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="202" y="1642" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="alert_id"><title>预警号　INT NOT NULL</title>
+<text x="213" y="1659" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">FU</text>
+<text x="256" y="1659" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">alert_id</text>
+<text x="578" y="1659" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<g data-field="scan_id"><title>批次号　INT NOT NULL</title>
+<text x="213" y="1682" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">FU</text>
+<text x="256" y="1682" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">scan_id</text>
+<text x="578" y="1682" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="202" y="1688" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="snapshot_id"><title>依据快照号　INT NOT NULL</title>
+<text x="213" y="1705" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="256" y="1705" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">snapshot_id</text>
+<text x="578" y="1705" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<g data-field="rule_id"><title>规则号　INT NOT NULL</title>
+<text x="213" y="1728" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">FU</text>
+<text x="256" y="1728" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">rule_id</text>
+<text x="578" y="1728" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="202" y="1734" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="evidence"><title>当次规则与实测值　JSON NOT NULL</title>
+<text x="256" y="1751" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">evidence</text>
+<text x="578" y="1751" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">JSON</text>
+</g>
+<rect x="202" y="1757" width="386" height="23" rx="0" fill="#FFF2E6" stroke="none" stroke-width="1"/>
+<text x="212" y="1774" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">U (alert_id, scan_id, rule_id)</text>
+</g>
+<g id="entity-alerts" data-key="alerts"><title>预警单  每名学生每学期至多一单。复合外键保证定级所用快照与学生、学期一致。</title>
+<rect x="1348" y="1515" width="390" height="330" rx="8" fill="#FFFFFF" stroke="#D49C65" stroke-width="2"/>
+<rect x="1348" y="1515" width="390" height="42" rx="8" fill="#A04916" stroke="none" stroke-width="1"/>
+<rect x="1348" y="1535" width="390" height="22" rx="0" fill="#A04916" stroke="none" stroke-width="1"/>
+<text x="1361" y="1543" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">预警单</text>
+<text x="1725" y="1543" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">alerts</text>
+<g data-field="id"><title>预警号　INT AUTO_INCREMENT PRIMARY KEY</title>
+<text x="1361" y="1578" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">P</text>
+<text x="1404" y="1578" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="1726" y="1578" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="1350" y="1584" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="student_id"><title>学生号　INT NOT NULL</title>
+<text x="1361" y="1601" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">FU</text>
+<text x="1404" y="1601" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">student_id</text>
+<text x="1726" y="1601" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<g data-field="term_id"><title>学期号　INT NOT NULL</title>
+<text x="1361" y="1624" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">FU</text>
+<text x="1404" y="1624" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">term_id</text>
+<text x="1726" y="1624" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="1350" y="1630" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="level_id"><title>当前等级　TINYINT NOT NULL</title>
+<text x="1361" y="1647" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="1404" y="1647" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">level_id</text>
+<text x="1726" y="1647" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">TINYINT</text>
+</g>
+<g data-field="snapshot_id"><title>定级快照号　INT NOT NULL</title>
+<text x="1361" y="1670" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="1404" y="1670" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">snapshot_id</text>
+<text x="1726" y="1670" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="1350" y="1676" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="status"><title>处理状态　ENUM(&#x27;pending&#x27;,&#x27;active&#x27;,&#x27;review&#x27;,&#x27;closed&#x27;) NOT NULL DEFAULT &#x27;pending&#x27;</title>
+<text x="1361" y="1693" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">I</text>
+<text x="1404" y="1693" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">status</text>
+<text x="1726" y="1693" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">ENUM</text>
+</g>
+<g data-field="reason"><title>预警原因　VARCHAR(500) NOT NULL</title>
+<text x="1404" y="1716" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">reason</text>
+<text x="1726" y="1716" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(500)</text>
+</g>
+<rect x="1350" y="1722" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="created_at"><title>预警时间　DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP</title>
+<text x="1404" y="1739" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">created_at</text>
+<text x="1726" y="1739" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DATETIME</text>
+</g>
+<g data-field="updated_at"><title>更新时间　DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</title>
+<text x="1361" y="1762" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">I</text>
+<text x="1404" y="1762" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">updated_at</text>
+<text x="1726" y="1762" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DATETIME</text>
+</g>
+<rect x="1350" y="1768" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="closed_at"><title>解除时间　DATETIME NULL</title>
+<text x="1361" y="1785" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">?</text>
+<text x="1404" y="1785" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">closed_at</text>
+<text x="1726" y="1785" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DATETIME</text>
+</g>
+<rect x="1350" y="1791" width="386" height="23" rx="0" fill="#FFF2E6" stroke="none" stroke-width="1"/>
+<text x="1360" y="1808" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">U (student_id, term_id)</text>
+<rect x="1350" y="1815" width="386" height="23" rx="0" fill="#FFF2E6" stroke="none" stroke-width="1"/>
+<text x="1360" y="1832" fill="#A04916" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">I (status, updated_at)</text>
+</g>
+<g id="entity-assignments" data-key="assignments"><title>派发单  一个预警单至多派发一次。派发单指定帮扶人、措施、计划和截止日期。</title>
+<rect x="3070" y="1562" width="390" height="236" rx="8" fill="#FFFFFF" stroke="#A58ED0" stroke-width="2"/>
+<rect x="3070" y="1562" width="390" height="42" rx="8" fill="#6042A2" stroke="none" stroke-width="1"/>
+<rect x="3070" y="1582" width="390" height="22" rx="0" fill="#6042A2" stroke="none" stroke-width="1"/>
+<text x="3083" y="1590" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">派发单</text>
+<text x="3447" y="1590" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">assignments</text>
+<g data-field="id"><title>派发号　INT AUTO_INCREMENT PRIMARY KEY</title>
+<text x="3083" y="1625" fill="#6042A2" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">P</text>
+<text x="3126" y="1625" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="3448" y="1625" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="3072" y="1631" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="alert_id"><title>预警号　INT NOT NULL UNIQUE</title>
+<text x="3083" y="1648" fill="#6042A2" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">FU</text>
+<text x="3126" y="1648" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">alert_id</text>
+<text x="3448" y="1648" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<g data-field="mentor_id"><title>帮扶人　INT NOT NULL</title>
+<text x="3083" y="1671" fill="#6042A2" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="3126" y="1671" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">mentor_id</text>
+<text x="3448" y="1671" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="3072" y="1677" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="measure_id"><title>措施号　INT NOT NULL</title>
+<text x="3083" y="1694" fill="#6042A2" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="3126" y="1694" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">measure_id</text>
+<text x="3448" y="1694" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<g data-field="assigned_by"><title>派发人　INT NOT NULL</title>
+<text x="3083" y="1717" fill="#6042A2" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="3126" y="1717" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">assigned_by</text>
+<text x="3448" y="1717" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="3072" y="1723" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="plan"><title>帮扶计划　VARCHAR(500) NOT NULL</title>
+<text x="3126" y="1740" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">plan</text>
+<text x="3448" y="1740" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(500)</text>
+</g>
+<g data-field="due_date"><title>计划截止日　DATE NOT NULL</title>
+<text x="3126" y="1763" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">due_date</text>
+<text x="3448" y="1763" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DATE</text>
+</g>
+<rect x="3072" y="1769" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="created_at"><title>派发时间　DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP</title>
+<text x="3126" y="1786" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">created_at</text>
+<text x="3448" y="1786" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DATETIME</text>
+</g>
+</g>
+<g id="entity-evaluations" data-key="evaluations"><title>效果评估  帮扶人申请解除预警时提交，驳回后可再次评估。</title>
+<rect x="3644" y="1596.5" width="390" height="167" rx="8" fill="#FFFFFF" stroke="#A58ED0" stroke-width="2"/>
+<rect x="3644" y="1596.5" width="390" height="42" rx="8" fill="#6042A2" stroke="none" stroke-width="1"/>
+<rect x="3644" y="1616.5" width="390" height="22" rx="0" fill="#6042A2" stroke="none" stroke-width="1"/>
+<text x="3657" y="1624.5" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">效果评估</text>
+<text x="4021" y="1624.5" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">evaluations</text>
+<g data-field="id"><title>评估号　INT AUTO_INCREMENT PRIMARY KEY</title>
+<text x="3657" y="1659.5" fill="#6042A2" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">P</text>
+<text x="3700" y="1659.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="4022" y="1659.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="3646" y="1665.5" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="assignment_id"><title>派发号　INT NOT NULL</title>
+<text x="3657" y="1682.5" fill="#6042A2" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="3700" y="1682.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">assignment_id</text>
+<text x="4022" y="1682.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<g data-field="summary"><title>评估说明　VARCHAR(500) NOT NULL</title>
+<text x="3700" y="1705.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">summary</text>
+<text x="4022" y="1705.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(500)</text>
+</g>
+<rect x="3646" y="1711.5" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="score"><title>效果评分　TINYINT NOT NULL</title>
+<text x="3700" y="1728.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">score</text>
+<text x="4022" y="1728.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">TINYINT</text>
+</g>
+<g data-field="created_at"><title>申请时间　DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP</title>
+<text x="3700" y="1751.5" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">created_at</text>
+<text x="4022" y="1751.5" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DATETIME</text>
+</g>
+</g>
+<g id="entity-rules" data-key="rules"><title>预警规则  一条启用规则按全部满足或任一满足组合条件，命中后给出风险级别。</title>
+<rect x="200" y="2095.4" width="390" height="190" rx="8" fill="#FFFFFF" stroke="#58AB9E" stroke-width="2"/>
+<rect x="200" y="2095.4" width="390" height="42" rx="8" fill="#006C65" stroke="none" stroke-width="1"/>
+<rect x="200" y="2115.4" width="390" height="22" rx="0" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="213" y="2123.4" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">预警规则</text>
+<text x="577" y="2123.4" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">rules</text>
+<g data-field="id"><title>规则号　INT AUTO_INCREMENT PRIMARY KEY</title>
+<text x="213" y="2158.4" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">P</text>
+<text x="256" y="2158.4" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="578" y="2158.4" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="202" y="2164.4" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="name"><title>规则名称　VARCHAR(60) NOT NULL UNIQUE</title>
+<text x="213" y="2181.4" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">U</text>
+<text x="256" y="2181.4" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">name</text>
+<text x="578" y="2181.4" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(60)</text>
+</g>
+<g data-field="level_id"><title>命中等级　TINYINT NOT NULL</title>
+<text x="213" y="2204.4" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="256" y="2204.4" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">level_id</text>
+<text x="578" y="2204.4" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">TINYINT</text>
+</g>
+<rect x="202" y="2210.4" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="logic_mode"><title>全部或任一　ENUM(&#x27;all&#x27;,&#x27;any&#x27;) NOT NULL</title>
+<text x="256" y="2227.4" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">logic_mode</text>
+<text x="578" y="2227.4" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">ENUM</text>
+</g>
+<g data-field="enabled"><title>是否启用　BOOLEAN NOT NULL DEFAULT TRUE</title>
+<text x="256" y="2250.4" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">enabled</text>
+<text x="578" y="2250.4" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">BOOLEAN</text>
+</g>
+<rect x="202" y="2256.4" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="updated_at"><title>修改时间　DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</title>
+<text x="256" y="2273.4" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">updated_at</text>
+<text x="578" y="2273.4" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DATETIME</text>
+</g>
+</g>
+<g id="entity-levels" data-key="levels"><title>风险等级  以数值 1、2、3 依次表示黄色、橙色、红色风险。</title>
+<rect x="774" y="2141.4" width="390" height="98" rx="8" fill="#FFFFFF" stroke="#58AB9E" stroke-width="2"/>
+<rect x="774" y="2141.4" width="390" height="42" rx="8" fill="#006C65" stroke="none" stroke-width="1"/>
+<rect x="774" y="2161.4" width="390" height="22" rx="0" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="787" y="2169.4" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">风险等级</text>
+<text x="1151" y="2169.4" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">levels</text>
+<g data-field="id"><title>等级号　TINYINT PRIMARY KEY</title>
+<text x="787" y="2204.4" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">P</text>
+<text x="830" y="2204.4" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="1152" y="2204.4" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">TINYINT</text>
+</g>
+<rect x="776" y="2210.4" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="name"><title>风险等级名　VARCHAR(20) NOT NULL UNIQUE</title>
+<text x="787" y="2227.4" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">U</text>
+<text x="830" y="2227.4" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">name</text>
+<text x="1152" y="2227.4" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(20)</text>
+</g>
+</g>
+<g id="entity-rule_conditions" data-key="rule_conditions"><title>规则条件  将一项指标及其比较条件绑定到规则。同一规则不重复保存相同条件。</title>
+<rect x="774" y="2477.7" width="390" height="191" rx="8" fill="#FFFFFF" stroke="#58AB9E" stroke-width="2"/>
+<rect x="774" y="2477.7" width="390" height="42" rx="8" fill="#006C65" stroke="none" stroke-width="1"/>
+<rect x="774" y="2497.7" width="390" height="22" rx="0" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="787" y="2505.7" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">规则条件</text>
+<text x="1151" y="2505.7" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">rule_conditions</text>
+<g data-field="id"><title>条件号　INT AUTO_INCREMENT PRIMARY KEY</title>
+<text x="787" y="2540.7" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">P</text>
+<text x="830" y="2540.7" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="1152" y="2540.7" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="776" y="2546.7" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="rule_id"><title>规则号　INT NOT NULL</title>
+<text x="787" y="2563.7" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">FU</text>
+<text x="830" y="2563.7" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">rule_id</text>
+<text x="1152" y="2563.7" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<g data-field="metric"><title>指标代码　VARCHAR(16) NOT NULL</title>
+<text x="787" y="2586.7" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">FU</text>
+<text x="830" y="2586.7" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">metric</text>
+<text x="1152" y="2586.7" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(16)</text>
+</g>
+<rect x="776" y="2592.7" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="op"><title>比较符　ENUM(&#x27;&lt;&#x27;,&#x27;&lt;=&#x27;,&#x27;=&#x27;,&#x27;&gt;=&#x27;,&#x27;&gt;&#x27;) NOT NULL</title>
+<text x="787" y="2609.7" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">U</text>
+<text x="830" y="2609.7" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">op</text>
+<text x="1152" y="2609.7" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">ENUM</text>
+</g>
+<g data-field="threshold"><title>阈值　DECIMAL(5,2) NOT NULL</title>
+<text x="787" y="2632.7" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">U</text>
+<text x="830" y="2632.7" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">threshold</text>
+<text x="1152" y="2632.7" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DECIMAL(5,2)</text>
+</g>
+<rect x="776" y="2638.7" width="386" height="23" rx="0" fill="#E6F6F1" stroke="none" stroke-width="1"/>
+<text x="786" y="2655.7" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">U (rule_id, metric, op, threshold)</text>
+</g>
+<g id="entity-indicators" data-key="indicators"><title>指标字典  记录四种可用于条件比较的指标、单位和上限。</title>
+<rect x="1348" y="2501.2" width="390" height="144" rx="8" fill="#FFFFFF" stroke="#58AB9E" stroke-width="2"/>
+<rect x="1348" y="2501.2" width="390" height="42" rx="8" fill="#006C65" stroke="none" stroke-width="1"/>
+<rect x="1348" y="2521.2" width="390" height="22" rx="0" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="1361" y="2529.2" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">指标字典</text>
+<text x="1725" y="2529.2" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">indicators</text>
+<g data-field="code"><title>指标代码　VARCHAR(16) PRIMARY KEY</title>
+<text x="1361" y="2564.2" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">P</text>
+<text x="1404" y="2564.2" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">code</text>
+<text x="1726" y="2564.2" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(16)</text>
+</g>
+<rect x="1350" y="2570.2" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="name"><title>指标名称　VARCHAR(30) NOT NULL UNIQUE</title>
+<text x="1361" y="2587.2" fill="#006C65" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">U</text>
+<text x="1404" y="2587.2" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">name</text>
+<text x="1726" y="2587.2" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(30)</text>
+</g>
+<g data-field="max_value"><title>上限　DECIMAL(5,2) NOT NULL</title>
+<text x="1404" y="2610.2" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">max_value</text>
+<text x="1726" y="2610.2" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DECIMAL(5,2)</text>
+</g>
+<rect x="1350" y="2616.2" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="unit"><title>单位　VARCHAR(8) NOT NULL</title>
+<text x="1404" y="2633.2" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">unit</text>
+<text x="1726" y="2633.2" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(8)</text>
+</g>
+</g>
+<g id="entity-measures" data-key="measures"><title>帮扶措施  可在派发时选择的帮扶措施目录。</title>
+<rect x="2496" y="2321.2" width="390" height="98" rx="8" fill="#FFFFFF" stroke="#A58ED0" stroke-width="2"/>
+<rect x="2496" y="2321.2" width="390" height="42" rx="8" fill="#6042A2" stroke="none" stroke-width="1"/>
+<rect x="2496" y="2341.2" width="390" height="22" rx="0" fill="#6042A2" stroke="none" stroke-width="1"/>
+<text x="2509" y="2349.2" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">帮扶措施</text>
+<text x="2873" y="2349.2" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">measures</text>
+<g data-field="id"><title>措施号　INT AUTO_INCREMENT PRIMARY KEY</title>
+<text x="2509" y="2384.2" fill="#6042A2" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">P</text>
+<text x="2552" y="2384.2" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="2874" y="2384.2" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="2498" y="2390.2" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="name"><title>措施名　VARCHAR(60) NOT NULL UNIQUE</title>
+<text x="2509" y="2407.2" fill="#6042A2" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">U</text>
+<text x="2552" y="2407.2" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">name</text>
+<text x="2874" y="2407.2" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(60)</text>
+</g>
+</g>
+<g id="entity-records" data-key="records"><title>跟踪记录  帮扶人追加的过程记录，每条记录包含当时的完成进度。</title>
+<rect x="3070" y="2286.7" width="390" height="167" rx="8" fill="#FFFFFF" stroke="#A58ED0" stroke-width="2"/>
+<rect x="3070" y="2286.7" width="390" height="42" rx="8" fill="#6042A2" stroke="none" stroke-width="1"/>
+<rect x="3070" y="2306.7" width="390" height="22" rx="0" fill="#6042A2" stroke="none" stroke-width="1"/>
+<text x="3083" y="2314.7" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">跟踪记录</text>
+<text x="3447" y="2314.7" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">records</text>
+<g data-field="id"><title>记录号　INT AUTO_INCREMENT PRIMARY KEY</title>
+<text x="3083" y="2349.7" fill="#6042A2" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">P</text>
+<text x="3126" y="2349.7" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="3448" y="2349.7" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="3072" y="2355.7" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="assignment_id"><title>派发号　INT NOT NULL</title>
+<text x="3083" y="2372.7" fill="#6042A2" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="3126" y="2372.7" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">assignment_id</text>
+<text x="3448" y="2372.7" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<g data-field="content"><title>跟踪内容　VARCHAR(500) NOT NULL</title>
+<text x="3126" y="2395.7" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">content</text>
+<text x="3448" y="2395.7" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(500)</text>
+</g>
+<rect x="3072" y="2401.7" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="progress"><title>进度百分数　TINYINT NOT NULL</title>
+<text x="3126" y="2418.7" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">progress</text>
+<text x="3448" y="2418.7" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">TINYINT</text>
+</g>
+<g data-field="created_at"><title>记录时间　DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP</title>
+<text x="3126" y="2441.7" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">created_at</text>
+<text x="3448" y="2441.7" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DATETIME</text>
+</g>
+</g>
+<g id="entity-feedback" data-key="feedback"><title>学生反馈  由被帮扶学生提交，评分范围为 1 到 5。</title>
+<rect x="3644" y="2286.7" width="390" height="167" rx="8" fill="#FFFFFF" stroke="#A58ED0" stroke-width="2"/>
+<rect x="3644" y="2286.7" width="390" height="42" rx="8" fill="#6042A2" stroke="none" stroke-width="1"/>
+<rect x="3644" y="2306.7" width="390" height="22" rx="0" fill="#6042A2" stroke="none" stroke-width="1"/>
+<text x="3657" y="2314.7" fill="#FFFFFF" font-size="20" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">学生反馈</text>
+<text x="4021" y="2314.7" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="end" font-family="Consolas,monospace">feedback</text>
+<g data-field="id"><title>反馈号　INT AUTO_INCREMENT PRIMARY KEY</title>
+<text x="3657" y="2349.7" fill="#6042A2" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">P</text>
+<text x="3700" y="2349.7" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">id</text>
+<text x="4022" y="2349.7" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<rect x="3646" y="2355.7" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="assignment_id"><title>派发号　INT NOT NULL</title>
+<text x="3657" y="2372.7" fill="#6042A2" font-size="15" font-weight="700" text-anchor="start" font-family="Consolas,monospace">F</text>
+<text x="3700" y="2372.7" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">assignment_id</text>
+<text x="4022" y="2372.7" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">INT</text>
+</g>
+<g data-field="content"><title>反馈内容　VARCHAR(500) NOT NULL</title>
+<text x="3700" y="2395.7" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">content</text>
+<text x="4022" y="2395.7" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">VARCHAR(500)</text>
+</g>
+<rect x="3646" y="2401.7" width="386" height="23" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1"/>
+<g data-field="rating"><title>满意度　TINYINT NOT NULL</title>
+<text x="3700" y="2418.7" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">rating</text>
+<text x="4022" y="2418.7" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">TINYINT</text>
+</g>
+<g data-field="created_at"><title>提交时间　DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP</title>
+<text x="3700" y="2441.7" fill="#223A50" font-size="17" font-weight="400" text-anchor="start" font-family="Consolas,monospace">created_at</text>
+<text x="4022" y="2441.7" fill="#49647A" font-size="16" font-weight="400" text-anchor="end" font-family="Consolas,monospace">DATETIME</text>
+</g>
+</g>
+<polyline points="54,2743 4066,2743" stroke="#DCE5ED" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="57,2781 119,2781" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="65,2773 65,2789" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="72,2773 72,2789" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="134" y="2789" fill="#49647A" font-size="22" font-weight="400" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">恰好 1</text>
+<polyline points="244,2781 306,2781" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="252,2773 252,2789" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="265" cy="2781" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+<text x="321" y="2789" fill="#49647A" font-size="22" font-weight="400" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">0 或 1</text>
+<polyline points="431,2781 493,2781" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="431,2773 445,2781 431,2789" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="452" cy="2781" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+<text x="508" y="2789" fill="#49647A" font-size="22" font-weight="400" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">0 或多条</text>
+<text x="784" y="2789" fill="#49647A" font-size="22" font-weight="400" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">从双竖线端读向圆圈端。连线交叉处没有连接。</text>
+<text x="784" y="2830" fill="#49647A" font-size="22" font-weight="400" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">唯一键成员可能组成联合约束。完整列定义、检查条件、引用列及索引顺序见数据字典。</text>
+<text x="2450" y="2788" fill="#49647A" font-size="22" font-weight="400" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">视图  v_latest_snapshot       存储过程  sp_rule_hits</text>
+<text x="2450" y="2830" fill="#49647A" font-size="22" font-weight="400" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">触发器  tr_alert_transition   tr_snapshot_immutable   tr_snapshot_no_delete</text>
+</svg>

@@ -1,0 +1,13 @@
+/work/
+/platform/node_modules/
+/platform/.runtime/
+*.log
+*.zip
+*.exe
+*.env
+*.docx
+*.pdf
+*.mp4
+~$*
+__pycache__/
+

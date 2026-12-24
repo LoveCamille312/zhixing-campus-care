@@ -1,0 +1,19 @@
+{
+  "name": "ieee-campus-care",
+  "version": "1.0.0",
+  "private": true,
+  "description": "知行 · IEEE 班学业预警与帮扶平台",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "init": "node db/init.js",
+    "demo": "node local.cjs",
+    "test": "node --env-file=.runtime/db.env tests/integration.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0"
+  }
+}

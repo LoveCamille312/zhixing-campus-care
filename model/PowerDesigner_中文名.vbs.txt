@@ -1,0 +1,218 @@
+' PowerDesigner 内置脚本编辑器专用。在空白 PDM 导入 PowerDesigner.sql 后运行。
+' 使用匹配的表和列代码补齐中文名称，保留原代码。不会连接数据库或保存文件。
+Option Explicit
+Sub SetChineseNames()
+    Dim mdl, tbl, col, rel, labels, descriptions, key, total
+    Set mdl = ActiveModel
+    If mdl Is Nothing Then
+        Output "请先打开课程设计的 PDM。"
+        Exit Sub
+    End If
+    If Not mdl.IsKindOf(PdPDM.cls_Model) Then
+        Output "当前模型不是 PDM。"
+        Exit Sub
+    End If
+    Set labels = CreateObject("Scripting.Dictionary")
+    Set descriptions = CreateObject("Scripting.Dictionary")
+    labels.Add "users", "用户"
+    descriptions.Add "users", "管理员、学生和帮扶人共用登录身份。角色与启用标记控制权限。"
+    labels.Add "users.id", "用户号"
+    labels.Add "users.username", "登录名"
+    labels.Add "users.password_hash", "加盐密码哈希"
+    labels.Add "users.name", "姓名"
+    labels.Add "users.role", "角色"
+    labels.Add "users.enabled", "是否启用"
+    labels.Add "users.created_at", "创建时间"
+    labels.Add "classes", "行政班"
+    descriptions.Add "classes", "行政班是学生分组和统计的基础。"
+    labels.Add "classes.id", "班级号"
+    labels.Add "classes.name", "班级名称"
+    labels.Add "classes.entry_year", "入学年"
+    labels.Add "students", "学生"
+    descriptions.Add "students", "复用用户主键，每位学生具有唯一学号，归属一个行政班。"
+    labels.Add "students.id", "学生用户号"
+    labels.Add "students.student_no", "学号"
+    labels.Add "students.class_id", "班级号"
+    labels.Add "mentors", "帮扶人"
+    descriptions.Add "mentors", "复用用户主键，记录导师、学长或教师等类型。"
+    labels.Add "mentors.id", "帮扶人用户号"
+    labels.Add "mentors.title", "帮扶人类型"
+    labels.Add "terms", "学期"
+    descriptions.Add "terms", "当前学期标志为 1，历史学期为 NULL。唯一约束允许至多一个当前学期。"
+    labels.Add "terms.id", "学期号"
+    labels.Add "terms.name", "学期名称"
+    labels.Add "terms.start_date", "起始日期"
+    labels.Add "terms.end_date", "截止日期"
+    labels.Add "terms.is_current", "是否当前学期"
+    labels.Add "snapshots", "指标快照"
+    descriptions.Add "snapshots", "按学生和学期追加版本，记录 GPA、挂科数、学分完成率与出勤率。"
+    labels.Add "snapshots.id", "快照号"
+    labels.Add "snapshots.term_id", "学期号"
+    labels.Add "snapshots.student_id", "学生号"
+    labels.Add "snapshots.version", "学期内版本号"
+    labels.Add "snapshots.gpa", "平均绩点"
+    labels.Add "snapshots.failed", "挂科数"
+    labels.Add "snapshots.credits", "学分完成率百分数"
+    labels.Add "snapshots.attendance", "出勤率百分数"
+    labels.Add "snapshots.created_by", "录入人"
+    labels.Add "snapshots.created_at", "采集时间"
+    labels.Add "indicators", "指标字典"
+    descriptions.Add "indicators", "记录四种可用于条件比较的指标、单位和上限。"
+    labels.Add "indicators.code", "指标代码"
+    labels.Add "indicators.name", "指标名称"
+    labels.Add "indicators.max_value", "上限"
+    labels.Add "indicators.unit", "单位"
+    labels.Add "levels", "风险等级"
+    descriptions.Add "levels", "以数值 1、2、3 依次表示黄色、橙色、红色风险。"
+    labels.Add "levels.id", "等级号"
+    labels.Add "levels.name", "风险等级名"
+    labels.Add "rules", "预警规则"
+    descriptions.Add "rules", "一条启用规则按全部满足或任一满足组合条件，命中后给出风险级别。"
+    labels.Add "rules.id", "规则号"
+    labels.Add "rules.name", "规则名称"
+    labels.Add "rules.level_id", "命中等级"
+    labels.Add "rules.logic_mode", "全部或任一"
+    labels.Add "rules.enabled", "是否启用"
+    labels.Add "rules.updated_at", "修改时间"
+    labels.Add "rule_conditions", "规则条件"
+    descriptions.Add "rule_conditions", "将一项指标及其比较条件绑定到规则。同一规则不重复保存相同条件。"
+    labels.Add "rule_conditions.id", "条件号"
+    labels.Add "rule_conditions.rule_id", "规则号"
+    labels.Add "rule_conditions.metric", "指标代码"
+    labels.Add "rule_conditions.op", "比较符"
+    labels.Add "rule_conditions.threshold", "阈值"
+    labels.Add "scans", "扫描批次"
+    descriptions.Add "scans", "记录每次批量判定的发起人、学期、扫描人数、新增数和升级数。"
+    labels.Add "scans.id", "批次号"
+    labels.Add "scans.term_id", "学期号"
+    labels.Add "scans.created_by", "发起人"
+    labels.Add "scans.total", "扫描人数"
+    labels.Add "scans.created", "新增数"
+    labels.Add "scans.upgraded", "升级数"
+    labels.Add "scans.created_at", "执行时间"
+    labels.Add "alerts", "预警单"
+    descriptions.Add "alerts", "每名学生每学期至多一单。复合外键保证定级所用快照与学生、学期一致。"
+    labels.Add "alerts.id", "预警号"
+    labels.Add "alerts.student_id", "学生号"
+    labels.Add "alerts.term_id", "学期号"
+    labels.Add "alerts.level_id", "当前等级"
+    labels.Add "alerts.snapshot_id", "定级快照号"
+    labels.Add "alerts.status", "处理状态"
+    labels.Add "alerts.reason", "预警原因"
+    labels.Add "alerts.created_at", "预警时间"
+    labels.Add "alerts.updated_at", "更新时间"
+    labels.Add "alerts.closed_at", "解除时间"
+    labels.Add "alert_matches", "命中依据"
+    descriptions.Add "alert_matches", "关联批次、规则、快照与预警单。证据保留当次规则内容，供事后复核。"
+    labels.Add "alert_matches.id", "命中号"
+    labels.Add "alert_matches.alert_id", "预警号"
+    labels.Add "alert_matches.scan_id", "批次号"
+    labels.Add "alert_matches.snapshot_id", "依据快照号"
+    labels.Add "alert_matches.rule_id", "规则号"
+    labels.Add "alert_matches.evidence", "当次规则与实测值"
+    labels.Add "alert_events", "预警事件"
+    descriptions.Add "alert_events", "按发生时间记录单个预警案例的操作与说明。"
+    labels.Add "alert_events.id", "事件号"
+    labels.Add "alert_events.alert_id", "预警号"
+    labels.Add "alert_events.actor_id", "操作人"
+    labels.Add "alert_events.action", "操作类型"
+    labels.Add "alert_events.detail", "事件详情"
+    labels.Add "alert_events.created_at", "发生时间"
+    labels.Add "measures", "帮扶措施"
+    descriptions.Add "measures", "可在派发时选择的帮扶措施目录。"
+    labels.Add "measures.id", "措施号"
+    labels.Add "measures.name", "措施名"
+    labels.Add "assignments", "派发单"
+    descriptions.Add "assignments", "一个预警单至多派发一次。派发单指定帮扶人、措施、计划和截止日期。"
+    labels.Add "assignments.id", "派发号"
+    labels.Add "assignments.alert_id", "预警号"
+    labels.Add "assignments.mentor_id", "帮扶人"
+    labels.Add "assignments.measure_id", "措施号"
+    labels.Add "assignments.assigned_by", "派发人"
+    labels.Add "assignments.plan", "帮扶计划"
+    labels.Add "assignments.due_date", "计划截止日"
+    labels.Add "assignments.created_at", "派发时间"
+    labels.Add "records", "跟踪记录"
+    descriptions.Add "records", "帮扶人追加的过程记录，每条记录包含当时的完成进度。"
+    labels.Add "records.id", "记录号"
+    labels.Add "records.assignment_id", "派发号"
+    labels.Add "records.content", "跟踪内容"
+    labels.Add "records.progress", "进度百分数"
+    labels.Add "records.created_at", "记录时间"
+    labels.Add "feedback", "学生反馈"
+    descriptions.Add "feedback", "由被帮扶学生提交，评分范围为 1 到 5。"
+    labels.Add "feedback.id", "反馈号"
+    labels.Add "feedback.assignment_id", "派发号"
+    labels.Add "feedback.content", "反馈内容"
+    labels.Add "feedback.rating", "满意度"
+    labels.Add "feedback.created_at", "提交时间"
+    labels.Add "evaluations", "效果评估"
+    descriptions.Add "evaluations", "帮扶人申请解除预警时提交，驳回后可再次评估。"
+    labels.Add "evaluations.id", "评估号"
+    labels.Add "evaluations.assignment_id", "派发号"
+    labels.Add "evaluations.summary", "评估说明"
+    labels.Add "evaluations.score", "效果评分"
+    labels.Add "evaluations.created_at", "申请时间"
+    labels.Add "reviews", "解除审批"
+    descriptions.Add "reviews", "每份评估至多对应一次审批，保留审批人、时间、决定和意见。"
+    labels.Add "reviews.id", "审批号"
+    labels.Add "reviews.evaluation_id", "评估号"
+    labels.Add "reviews.reviewer_id", "审批人"
+    labels.Add "reviews.decision", "审批决定"
+    labels.Add "reviews.comment", "审批意见"
+    labels.Add "reviews.created_at", "审批时间"
+    labels.Add "notices", "站内通知"
+    descriptions.Add "notices", "按用户保存预警相关消息，未读时已读时间为空。"
+    labels.Add "notices.id", "通知号"
+    labels.Add "notices.user_id", "收件人"
+    labels.Add "notices.alert_id", "关联预警号"
+    labels.Add "notices.title", "通知标题"
+    labels.Add "notices.content", "通知正文"
+    labels.Add "notices.read_at", "已读时间"
+    labels.Add "notices.created_at", "发送时间"
+    labels.Add "audit_logs", "操作审计"
+    descriptions.Add "audit_logs", "保留跨业务操作的执行人、发生时间和变更摘要。"
+    labels.Add "audit_logs.id", "日志号"
+    labels.Add "audit_logs.actor_id", "操作人"
+    labels.Add "audit_logs.action", "操作名称"
+    labels.Add "audit_logs.detail", "变更摘要"
+    labels.Add "audit_logs.created_at", "写入时间"
+    labels.Add "sessions", "登录会话"
+    descriptions.Add "sessions", "仅保存会话令牌的摘要，过期或失效后拒绝访问。"
+    labels.Add "sessions.token_hash", "会话令牌摘要"
+    labels.Add "sessions.user_id", "用户号"
+    labels.Add "sessions.expires_at", "过期时间"
+    If mdl.Tables.Count <> 23 Or mdl.References.Count <> 34 Then
+        Output "预期 23 张表和 34 条引用，实际 " & mdl.Tables.Count & " 张表和 " & mdl.References.Count & " 条引用。请核对导入结果。"
+        Exit Sub
+    End If
+    total = 0
+    For Each tbl In mdl.Tables
+        key = LCase(tbl.Code)
+        If Not labels.Exists(key) Then
+            Output "未知表 " & key
+            Exit Sub
+        End If
+        For Each col In tbl.Columns
+            If Not labels.Exists(key & "." & LCase(col.Code)) Then
+                Output "未知列 " & key & "." & col.Code
+                Exit Sub
+            End If
+            total = total + 1
+        Next
+    Next
+    If total <> 122 Then
+        Output "列数不符，请核对导入结果。"
+        Exit Sub
+    End If
+    For Each tbl In mdl.Tables
+        key = LCase(tbl.Code)
+        tbl.SetNameAndCode labels(key), tbl.Code
+        tbl.Comment = descriptions(key)
+        For Each col In tbl.Columns
+            col.SetNameAndCode labels(key & "." & LCase(col.Code)), col.Code
+        Next
+    Next
+    Output "已为 23 张表、122 个字段添加中文名。请检查引用与图形排布，再另存为 PDM。"
+End Sub
+Call SetChineseNames()

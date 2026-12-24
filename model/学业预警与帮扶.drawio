@@ -1,0 +1,821 @@
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="CDM" name="CDM 概念模型">
+    <mxGraphModel grid="1" gridSize="10" guides="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2130" pageHeight="1564">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="caption" parent="1" vertex="1" value="学业预警与帮扶平台　CDM 概念模型" style="text;align=left;verticalAlign=middle;fontSize=34;fontStyle=1;fontColor=#162F45;fontFamily=Microsoft YaHei;">
+          <mxGeometry x="54" y="26" width="1240" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="scans" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;扫描批次&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;时间、扫描人数&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#FFF2E6;strokeColor=#D49C65;fontColor=#A04916;strokeWidth=2;">
+          <mxGeometry x="132.5" y="284" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="classes" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;行政班&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;班名、入学年&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#EAF3FF;strokeColor=#83ACD9;fontColor=#22569D;strokeWidth=2;">
+          <mxGeometry x="720.5" y="284" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="users" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;用户&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;登录名、角色&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#EAF3FF;strokeColor=#83ACD9;fontColor=#22569D;strokeWidth=2;">
+          <mxGeometry x="1014.5" y="284" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="audit_logs" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;操作审计&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;操作、变更摘要&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#F0F4F8;strokeColor=#9AAEBF;fontColor=#3F566C;strokeWidth=2;">
+          <mxGeometry x="1308.5" y="284" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="sessions" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;登录会话&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;令牌摘要、到期日&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#F0F4F8;strokeColor=#9AAEBF;fontColor=#3F566C;strokeWidth=2;">
+          <mxGeometry x="1602.5" y="284" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="terms" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;学期&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;起止日期&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#E6F6F1;strokeColor=#58AB9E;fontColor=#006C65;strokeWidth=2;">
+          <mxGeometry x="132.5" y="584" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshots" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;指标快照&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;版本、四项指标&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#E6F6F1;strokeColor=#58AB9E;fontColor=#006C65;strokeWidth=2;">
+          <mxGeometry x="426.5" y="584" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="students" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;学生&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;学号、班级&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#EAF3FF;strokeColor=#83ACD9;fontColor=#22569D;strokeWidth=2;">
+          <mxGeometry x="720.5" y="584" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="alert_events" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;预警事件&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;操作人、详情&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#FFF2E6;strokeColor=#D49C65;fontColor=#A04916;strokeWidth=2;">
+          <mxGeometry x="1014.5" y="584" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="notices" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;站内通知&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;收件人、标题&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#F0F4F8;strokeColor=#9AAEBF;fontColor=#3F566C;strokeWidth=2;">
+          <mxGeometry x="1308.5" y="584" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="mentors" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;帮扶人&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;帮扶人类型&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#EAF3FF;strokeColor=#83ACD9;fontColor=#22569D;strokeWidth=2;">
+          <mxGeometry x="1602.5" y="584" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="reviews" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;解除审批&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;决定、意见&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#F3EEFF;strokeColor=#A58ED0;fontColor=#6042A2;strokeWidth=2;">
+          <mxGeometry x="1896.5" y="584" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="alert_matches" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;命中依据&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;规则及实测值&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#FFF2E6;strokeColor=#D49C65;fontColor=#A04916;strokeWidth=2;">
+          <mxGeometry x="132.5" y="884" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="alerts" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;预警单&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;等级、处理状态&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#FFF2E6;strokeColor=#D49C65;fontColor=#A04916;strokeWidth=2;">
+          <mxGeometry x="720.5" y="884" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="assignments" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;派发单&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;计划、截止日&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#F3EEFF;strokeColor=#A58ED0;fontColor=#6042A2;strokeWidth=2;">
+          <mxGeometry x="1602.5" y="884" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="evaluations" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;效果评估&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;说明、评分&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#F3EEFF;strokeColor=#A58ED0;fontColor=#6042A2;strokeWidth=2;">
+          <mxGeometry x="1896.5" y="884" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="rules" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;预警规则&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;组合方式、等级&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#E6F6F1;strokeColor=#58AB9E;fontColor=#006C65;strokeWidth=2;">
+          <mxGeometry x="132.5" y="1148" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="levels" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;风险等级&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;等级号、名称&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#E6F6F1;strokeColor=#58AB9E;fontColor=#006C65;strokeWidth=2;">
+          <mxGeometry x="426.5" y="1148" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_conditions" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;规则条件&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;比较符、阈值&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#E6F6F1;strokeColor=#58AB9E;fontColor=#006C65;strokeWidth=2;">
+          <mxGeometry x="426.5" y="1346" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="indicators" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;指标字典&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;代码、单位&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#E6F6F1;strokeColor=#58AB9E;fontColor=#006C65;strokeWidth=2;">
+          <mxGeometry x="720.5" y="1346" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="measures" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;帮扶措施&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;措施名称&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#F3EEFF;strokeColor=#A58ED0;fontColor=#6042A2;strokeWidth=2;">
+          <mxGeometry x="1308.5" y="1241" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="records" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;跟踪记录&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;内容、进度&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#F3EEFF;strokeColor=#A58ED0;fontColor=#6042A2;strokeWidth=2;">
+          <mxGeometry x="1602.5" y="1241" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="feedback" parent="1" vertex="1" value="&lt;b style=&quot;font-size:26px&quot;&gt;学生反馈&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:17px&quot;&gt;内容、满意度&lt;/span&gt;" style="rounded=1;arcSize=10;html=1;fontFamily=Microsoft YaHei;fillColor=#F3EEFF;strokeColor=#A58ED0;fontColor=#6042A2;strokeWidth=2;">
+          <mxGeometry x="1896.5" y="1241" width="183" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_scan_author" value="发起" parent="1" edge="1" source="users" target="scans" style="exitX=0.35541;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1079.54" y="167" />
+              <mxPoint x="224" y="167" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_snapshot_author" value="录入" parent="1" edge="1" source="users" target="snapshots" style="exitX=0.0;exitY=0.296875;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.237814" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="964.88" y="312.5" />
+              <mxPoint x="964.88" y="230" />
+              <mxPoint x="518" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_student_user" value="对应" parent="1" edge="1" source="users" target="students" style="exitX=0.0;exitY=0.703125;exitPerimeter=0;entryX=0.676721;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToOne;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.179109" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="964.88" y="351.5" />
+              <mxPoint x="964.88" y="479" />
+              <mxPoint x="844.34" y="479" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_student_class" value="包含" parent="1" edge="1" source="classes" target="students" style="exitX=0.323279;exitY=1.0;exitPerimeter=0;entryX=0.323279;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_audit_actor" value="记录" parent="1" edge="1" source="users" target="audit_logs" style="exitX=1.0;exitY=0.296875;exitPerimeter=0;entryX=0.0;entryY=0.296875;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_session_user" value="建立" parent="1" edge="1" source="users" target="sessions" style="exitX=0.917705;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1182.44" y="230" />
+              <mxPoint x="1694" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_review_admin" value="审批" parent="1" edge="1" source="users" target="reviews" style="exitX=0.64459;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.215899" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1132.46" y="167" />
+              <mxPoint x="1988" y="167" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_mentor_user" value="对应" parent="1" edge="1" source="users" target="mentors" style="exitX=1.0;exitY=0.703125;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToOne;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.028889" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1255.94" y="351.5" />
+              <mxPoint x="1255.94" y="428" />
+              <mxPoint x="1694" y="428" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_assign_admin" value="派发" parent="1" edge="1" source="users" target="assignments" style="exitX=0.821311;exitY=1.0;exitPerimeter=0;entryX=0.194754;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.418626" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1164.8" y="473" />
+              <mxPoint x="1547" y="473" />
+              <mxPoint x="1547" y="776" />
+              <mxPoint x="1638.14" y="776" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_notice_user" value="接收" parent="1" edge="1" source="users" target="notices" style="exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.162651" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1106" y="522.5" />
+              <mxPoint x="1400" y="522.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_event_actor" value="操作" parent="1" edge="1" source="users" target="alert_events" style="exitX=0.178689;exitY=1.0;exitPerimeter=0;entryX=0.178689;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_scan_term" value="包含" parent="1" edge="1" source="terms" target="scans" style="exitX=0.5;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_hit_scan" value="产生" parent="1" edge="1" source="scans" target="alert_matches" style="exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="62.3" y="332" />
+              <mxPoint x="62.3" y="932" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_snapshot_term" value="归档" parent="1" edge="1" source="terms" target="snapshots" style="exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_alert_term" value="涵盖" parent="1" edge="1" source="terms" target="alerts" style="exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.130492;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.243229" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="224" y="824" />
+              <mxPoint x="744.38" y="824" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_alert_snapshot" value="定级" parent="1" edge="1" source="snapshots" target="alerts" style="exitX=0.708852;exitY=1.0;exitPerimeter=0;entryX=0.387541;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToOne;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.095628" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="556.22" y="761" />
+              <mxPoint x="791.42" y="761" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_hit_snapshot" value="取证" parent="1" edge="1" source="snapshots" target="alert_matches" style="exitX=0.291148;exitY=1.0;exitPerimeter=0;entryX=1.0;entryY=0.28125;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.584396" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="479.78" y="911" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_snapshot_student" value="具有" parent="1" edge="1" source="students" target="snapshots" style="exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_alert_student" value="关联" parent="1" edge="1" source="students" target="alerts" style="exitX=0.64459;exitY=1.0;exitPerimeter=0;entryX=0.64459;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_event_alert" value="记载" parent="1" edge="1" source="alerts" target="alert_events" style="exitX=0.901639;exitY=0.0;exitPerimeter=0;entryX=0.178689;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.114848" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="885.5" y="761" />
+              <mxPoint x="1047.2" y="761" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_notice_alert" value="触发" parent="1" edge="1" source="alerts" target="notices" style="exitX=1.0;exitY=0.28125;exitPerimeter=0;entryX=0.5;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.317526" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1400" y="911" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_assign_alert" value="安排" parent="1" edge="1" source="alerts" target="assignments" style="exitX=1.0;exitY=0.71875;exitPerimeter=0;entryX=0.0;entryY=0.71875;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToOne;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_hit_alert" value="追溯" parent="1" edge="1" source="alerts" target="alert_matches" style="exitX=0.0;exitY=0.71875;exitPerimeter=0;entryX=1.0;entryY=0.71875;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_alert_level" value="标识" parent="1" edge="1" source="levels" target="alerts" style="exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.5;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.516129" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="812" y="1196" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_rule_level" value="定义" parent="1" edge="1" source="levels" target="rules" style="exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_condition_rule" value="包含" parent="1" edge="1" source="rules" target="rule_conditions" style="exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.425532" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="224" y="1394" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_condition_metric" value="限定" parent="1" edge="1" source="indicators" target="rule_conditions" style="exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_hit_rule" value="命中" parent="1" edge="1" source="rules" target="alert_matches" style="exitX=0.5;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_assign_mentor" value="承接" parent="1" edge="1" source="mentors" target="assignments" style="exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_eval_assignment" value="评估" parent="1" edge="1" source="assignments" target="evaluations" style="exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_review_eval" value="送审" parent="1" edge="1" source="evaluations" target="reviews" style="exitX=0.5;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToOne;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_assign_measure" value="用于" parent="1" edge="1" source="measures" target="assignments" style="exitX=0.5;exitY=0.0;exitPerimeter=0;entryX=0.178689;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.054414" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1400" y="1097" />
+              <mxPoint x="1635.2" y="1097" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_record_assignment" value="跟踪" parent="1" edge="1" source="assignments" target="records" style="exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_feedback_assignment" value="反馈" parent="1" edge="1" source="assignments" target="feedback" style="exitX=0.821311;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.054414" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1752.8" y="1097" />
+              <mxPoint x="1988" y="1097" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="LDM" name="LDM 逻辑模型">
+    <mxGraphModel grid="1" gridSize="10" guides="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4120" pageHeight="2868">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="caption" parent="1" vertex="1" value="学业预警与帮扶平台　LDM 逻辑模型" style="text;align=left;verticalAlign=middle;fontSize=34;fontStyle=1;fontColor=#162F45;fontFamily=Microsoft YaHei;">
+          <mxGeometry x="54" y="26" width="1240" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="scans" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#A04916;color:white;font-size:19px;font-weight:700&quot;&gt;　扫描批次　scans&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;P&lt;/b&gt;　id　批次号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;F&lt;/b&gt;　term_id　学期号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;F&lt;/b&gt;　created_by　发起人&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　total　扫描人数&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　created　新增数&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　upgraded　升级数&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　created_at　执行时间&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#D49C65;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="200" y="413.5" width="390" height="213" as="geometry" />
+        </mxCell>
+        <mxCell id="classes" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#22569D;color:white;font-size:19px;font-weight:700&quot;&gt;　行政班　classes&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;P&lt;/b&gt;　id　班级号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;U&lt;/b&gt;　name　班级名称&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;&lt;/b&gt;　entry_year　入学年&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#83ACD9;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="1348" y="459.5" width="390" height="121" as="geometry" />
+        </mxCell>
+        <mxCell id="users" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#22569D;color:white;font-size:19px;font-weight:700&quot;&gt;　用户　users&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;P&lt;/b&gt;　id　用户号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;U&lt;/b&gt;　username　登录名&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;&lt;/b&gt;　password_hash　加盐密码哈希&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;&lt;/b&gt;　name　姓名&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;&lt;/b&gt;　role　角色&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;&lt;/b&gt;　enabled　是否启用&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;&lt;/b&gt;　created_at　创建时间&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#83ACD9;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="1922" y="413.5" width="390" height="213" as="geometry" />
+        </mxCell>
+        <mxCell id="audit_logs" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#3F566C;color:white;font-size:19px;font-weight:700&quot;&gt;　操作审计　audit_logs&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;P&lt;/b&gt;　id　日志号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;F&lt;/b&gt;　actor_id　操作人&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;&lt;/b&gt;　action　操作名称&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;&lt;/b&gt;　detail　变更摘要&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;&lt;/b&gt;　created_at　写入时间&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#9AAEBF;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="2496" y="436.5" width="390" height="167" as="geometry" />
+        </mxCell>
+        <mxCell id="sessions" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#3F566C;color:white;font-size:19px;font-weight:700&quot;&gt;　登录会话　sessions&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;P&lt;/b&gt;　token_hash　会话令牌摘要&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;F&lt;/b&gt;　user_id　用户号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;&lt;/b&gt;　expires_at　过期时间&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#9AAEBF;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="3070" y="459.5" width="390" height="121" as="geometry" />
+        </mxCell>
+        <mxCell id="terms" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#006C65;color:white;font-size:19px;font-weight:700&quot;&gt;　学期　terms&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;P&lt;/b&gt;　id　学期号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;U&lt;/b&gt;　name　学期名称&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　start_date　起始日期&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　end_date　截止日期&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;U?&lt;/b&gt;　is_current　是否当前学期&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#58AB9E;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="200" y="1016.5" width="390" height="167" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshots" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#006C65;color:white;font-size:19px;font-weight:700&quot;&gt;　指标快照　snapshots&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;PU&lt;/b&gt;　id　快照号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;FU&lt;/b&gt;　term_id　学期号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;FU&lt;/b&gt;　student_id　学生号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;U&lt;/b&gt;　version　学期内版本号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　gpa　平均绩点&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　failed　挂科数&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　credits　学分完成率百分数&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　attendance　出勤率百分数&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;F&lt;/b&gt;　created_by　录入人&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　created_at　采集时间&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#58AB9E;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="774" y="959" width="390" height="282" as="geometry" />
+        </mxCell>
+        <mxCell id="students" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#22569D;color:white;font-size:19px;font-weight:700&quot;&gt;　学生　students&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;PF&lt;/b&gt;　id　学生用户号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;U&lt;/b&gt;　student_no　学号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;F&lt;/b&gt;　class_id　班级号&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#83ACD9;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="1348" y="1039.5" width="390" height="121" as="geometry" />
+        </mxCell>
+        <mxCell id="alert_events" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#A04916;color:white;font-size:19px;font-weight:700&quot;&gt;　预警事件　alert_events&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;P&lt;/b&gt;　id　事件号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;F&lt;/b&gt;　alert_id　预警号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;F&lt;/b&gt;　actor_id　操作人&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　action　操作类型&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　detail　事件详情&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　created_at　发生时间&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#D49C65;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="1922" y="1005" width="390" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="notices" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#3F566C;color:white;font-size:19px;font-weight:700&quot;&gt;　站内通知　notices&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;P&lt;/b&gt;　id　通知号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;F&lt;/b&gt;　user_id　收件人&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;F&lt;/b&gt;　alert_id　关联预警号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;&lt;/b&gt;　title　通知标题&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;&lt;/b&gt;　content　通知正文&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;?&lt;/b&gt;　read_at　已读时间&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;&lt;/b&gt;　created_at　发送时间&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#9AAEBF;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="2496" y="993.5" width="390" height="213" as="geometry" />
+        </mxCell>
+        <mxCell id="mentors" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#22569D;color:white;font-size:19px;font-weight:700&quot;&gt;　帮扶人　mentors&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;PF&lt;/b&gt;　id　帮扶人用户号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;&lt;/b&gt;　title　帮扶人类型&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#83ACD9;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="3070" y="1051" width="390" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="reviews" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#6042A2;color:white;font-size:19px;font-weight:700&quot;&gt;　解除审批　reviews&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;P&lt;/b&gt;　id　审批号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;FU&lt;/b&gt;　evaluation_id　评估号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;F&lt;/b&gt;　reviewer_id　审批人&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　decision　审批决定&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　comment　审批意见&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　created_at　审批时间&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#A58ED0;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="3644" y="1005" width="390" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="alert_matches" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#A04916;color:white;font-size:19px;font-weight:700&quot;&gt;　命中依据　alert_matches&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;P&lt;/b&gt;　id　命中号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;FU&lt;/b&gt;　alert_id　预警号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;FU&lt;/b&gt;　scan_id　批次号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;F&lt;/b&gt;　snapshot_id　依据快照号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;FU&lt;/b&gt;　rule_id　规则号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　evidence　当次规则与实测值&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#D49C65;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="200" y="1585" width="390" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="alerts" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#A04916;color:white;font-size:19px;font-weight:700&quot;&gt;　预警单　alerts&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;P&lt;/b&gt;　id　预警号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;FU&lt;/b&gt;　student_id　学生号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;FU&lt;/b&gt;　term_id　学期号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;F&lt;/b&gt;　level_id　当前等级&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;F&lt;/b&gt;　snapshot_id　定级快照号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　status　处理状态&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　reason　预警原因&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　created_at　预警时间&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　updated_at　更新时间&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;?&lt;/b&gt;　closed_at　解除时间&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#D49C65;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="1348" y="1539" width="390" height="282" as="geometry" />
+        </mxCell>
+        <mxCell id="assignments" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#6042A2;color:white;font-size:19px;font-weight:700&quot;&gt;　派发单　assignments&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;P&lt;/b&gt;　id　派发号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;FU&lt;/b&gt;　alert_id　预警号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;F&lt;/b&gt;　mentor_id　帮扶人&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;F&lt;/b&gt;　measure_id　措施号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;F&lt;/b&gt;　assigned_by　派发人&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　plan　帮扶计划&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　due_date　计划截止日&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　created_at　派发时间&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#A58ED0;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="3070" y="1562" width="390" height="236" as="geometry" />
+        </mxCell>
+        <mxCell id="evaluations" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#6042A2;color:white;font-size:19px;font-weight:700&quot;&gt;　效果评估　evaluations&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;P&lt;/b&gt;　id　评估号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;F&lt;/b&gt;　assignment_id　派发号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　summary　评估说明&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　score　效果评分&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　created_at　申请时间&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#A58ED0;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="3644" y="1596.5" width="390" height="167" as="geometry" />
+        </mxCell>
+        <mxCell id="rules" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#006C65;color:white;font-size:19px;font-weight:700&quot;&gt;　预警规则　rules&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;P&lt;/b&gt;　id　规则号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;U&lt;/b&gt;　name　规则名称&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;F&lt;/b&gt;　level_id　命中等级&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　logic_mode　全部或任一&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　enabled　是否启用&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　updated_at　修改时间&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#58AB9E;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="200" y="2095.4" width="390" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="levels" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#006C65;color:white;font-size:19px;font-weight:700&quot;&gt;　风险等级　levels&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;P&lt;/b&gt;　id　等级号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;U&lt;/b&gt;　name　风险等级名&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#58AB9E;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="774" y="2141.4" width="390" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_conditions" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#006C65;color:white;font-size:19px;font-weight:700&quot;&gt;　规则条件　rule_conditions&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;P&lt;/b&gt;　id　条件号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;FU&lt;/b&gt;　rule_id　规则号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;FU&lt;/b&gt;　metric　指标代码&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;U&lt;/b&gt;　op　比较符&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;U&lt;/b&gt;　threshold　阈值&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#58AB9E;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="774" y="2489.7" width="390" height="167" as="geometry" />
+        </mxCell>
+        <mxCell id="indicators" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#006C65;color:white;font-size:19px;font-weight:700&quot;&gt;　指标字典　indicators&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;P&lt;/b&gt;　code　指标代码&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;U&lt;/b&gt;　name　指标名称&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　max_value　上限&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　unit　单位&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#58AB9E;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="1348" y="2501.2" width="390" height="144" as="geometry" />
+        </mxCell>
+        <mxCell id="measures" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#6042A2;color:white;font-size:19px;font-weight:700&quot;&gt;　帮扶措施　measures&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;P&lt;/b&gt;　id　措施号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;U&lt;/b&gt;　name　措施名&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#A58ED0;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="2496" y="2321.2" width="390" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="records" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#6042A2;color:white;font-size:19px;font-weight:700&quot;&gt;　跟踪记录　records&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;P&lt;/b&gt;　id　记录号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;F&lt;/b&gt;　assignment_id　派发号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　content　跟踪内容&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　progress　进度百分数&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　created_at　记录时间&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#A58ED0;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="3070" y="2286.7" width="390" height="167" as="geometry" />
+        </mxCell>
+        <mxCell id="feedback" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#6042A2;color:white;font-size:19px;font-weight:700&quot;&gt;　学生反馈　feedback&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;P&lt;/b&gt;　id　反馈号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;F&lt;/b&gt;　assignment_id　派发号&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　content　反馈内容&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　rating　满意度&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　created_at　提交时间&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#A58ED0;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="3644" y="2286.7" width="390" height="167" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_scan_author" value="发起" parent="1" edge="1" source="users" target="scans" style="exitX=0.367538;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="2065.34" y="201" />
+              <mxPoint x="395" y="201" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_snapshot_author" value="录入" parent="1" edge="1" source="users" target="snapshots" style="exitX=0.0;exitY=0.323005;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.226557" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1841.48" y="482.3" />
+              <mxPoint x="1841.48" y="322.8" />
+              <mxPoint x="969" y="322.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_student_user" value="对应" parent="1" edge="1" source="users" target="students" style="exitX=0.0;exitY=0.676995;exitPerimeter=0;entryX=0.661897;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToOne;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.114986" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1841.48" y="557.7" />
+              <mxPoint x="1841.48" y="804.2" />
+              <mxPoint x="1606.14" y="804.2" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_student_class" value="包含" parent="1" edge="1" source="classes" target="students" style="exitX=0.338103;exitY=1.0;exitPerimeter=0;entryX=0.338103;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_audit_actor" value="记录" parent="1" edge="1" source="users" target="audit_logs" style="exitX=1.0;exitY=0.323005;exitPerimeter=0;entryX=0.0;entryY=0.274251;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_session_user" value="建立" parent="1" edge="1" source="users" target="sessions" style="exitX=0.882667;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.037515" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="2266.24" y="322.8" />
+              <mxPoint x="3265" y="322.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_review_admin" value="审批" parent="1" edge="1" source="users" target="reviews" style="exitX=0.632462;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.220147" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="2168.66" y="201" />
+              <mxPoint x="3839" y="201" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_mentor_user" value="对应" parent="1" edge="1" source="users" target="mentors" style="exitX=1.0;exitY=0.676995;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToOne;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.068976" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="2409.74" y="557.7" />
+              <mxPoint x="2409.74" y="705.6" />
+              <mxPoint x="3265" y="705.6" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_assign_admin" value="派发" parent="1" edge="1" source="users" target="assignments" style="exitX=0.794359;exitY=1.0;exitPerimeter=0;entryX=0.220359;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.420103" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="2231.8" y="792.6" />
+              <mxPoint x="2978" y="792.6" />
+              <mxPoint x="2978" y="1378.4" />
+              <mxPoint x="3155.94" y="1378.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_notice_user" value="接收" parent="1" edge="1" source="users" target="notices" style="exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.166419" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="2117" y="888.3" />
+              <mxPoint x="2691" y="888.3" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_event_actor" value="操作" parent="1" edge="1" source="users" target="alert_events" style="exitX=0.205641;exitY=1.0;exitPerimeter=0;entryX=0.205641;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_scan_term" value="包含" parent="1" edge="1" source="terms" target="scans" style="exitX=0.5;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_hit_scan" value="产生" parent="1" edge="1" source="scans" target="alert_matches" style="exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="79.3" y="520" />
+              <mxPoint x="79.3" y="1680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_snapshot_term" value="归档" parent="1" edge="1" source="terms" target="snapshots" style="exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_alert_term" value="涵盖" parent="1" edge="1" source="terms" target="alerts" style="exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.161487;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.210058" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="395" y="1471.2" />
+              <mxPoint x="1410.98" y="1471.2" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_alert_snapshot" value="定级" parent="1" edge="1" source="snapshots" target="alerts" style="exitX=0.691333;exitY=1.0;exitPerimeter=0;entryX=0.396974;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToOne;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.107237" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1043.62" y="1349.4" />
+              <mxPoint x="1502.82" y="1349.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_hit_snapshot" value="取证" parent="1" edge="1" source="snapshots" target="alert_matches" style="exitX=0.308667;exitY=1.0;exitPerimeter=0;entryX=1.0;entryY=0.286316;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.566891" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="894.38" y="1639.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_snapshot_student" value="具有" parent="1" edge="1" source="students" target="snapshots" style="exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_alert_student" value="关联" parent="1" edge="1" source="students" target="alerts" style="exitX=0.632462;exitY=1.0;exitPerimeter=0;entryX=0.632462;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_event_alert" value="记载" parent="1" edge="1" source="alerts" target="alert_events" style="exitX=0.867949;exitY=0.0;exitPerimeter=0;entryX=0.205641;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.053358" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1686.5" y="1349.4" />
+              <mxPoint x="2002.2" y="1349.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_notice_alert" value="触发" parent="1" edge="1" source="alerts" target="notices" style="exitX=1.0;exitY=0.356028;exitPerimeter=0;entryX=0.5;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.31236" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="2691" y="1639.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_assign_alert" value="安排" parent="1" edge="1" source="alerts" target="assignments" style="exitX=1.0;exitY=0.643972;exitPerimeter=0;entryX=0.0;entryY=0.672034;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToOne;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_hit_alert" value="追溯" parent="1" edge="1" source="alerts" target="alert_matches" style="exitX=0.0;exitY=0.643972;exitPerimeter=0;entryX=1.0;entryY=0.713684;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_alert_level" value="标识" parent="1" edge="1" source="levels" target="alerts" style="exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.5;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.493586" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1543" y="2190.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_rule_level" value="定义" parent="1" edge="1" source="levels" target="rules" style="exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_condition_rule" value="包含" parent="1" edge="1" source="rules" target="rule_conditions" style="exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.431614" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="395" y="2573.2" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_condition_metric" value="限定" parent="1" edge="1" source="indicators" target="rule_conditions" style="exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_hit_rule" value="命中" parent="1" edge="1" source="rules" target="alert_matches" style="exitX=0.5;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_assign_mentor" value="承接" parent="1" edge="1" source="mentors" target="assignments" style="exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_eval_assignment" value="评估" parent="1" edge="1" source="assignments" target="evaluations" style="exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_review_eval" value="送审" parent="1" edge="1" source="evaluations" target="reviews" style="exitX=0.5;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToOne;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_assign_measure" value="用于" parent="1" edge="1" source="measures" target="assignments" style="exitX=0.5;exitY=0.0;exitPerimeter=0;entryX=0.205641;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.123371" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="2691" y="1999" />
+              <mxPoint x="3150.2" y="1999" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_record_assignment" value="跟踪" parent="1" edge="1" source="assignments" target="records" style="exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_feedback_assignment" value="反馈" parent="1" edge="1" source="assignments" target="feedback" style="exitX=0.794359;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.091465" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="3379.8" y="1999" />
+              <mxPoint x="3839" y="1999" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="PDM" name="PDM 物理模型">
+    <mxGraphModel grid="1" gridSize="10" guides="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4120" pageHeight="2868">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="caption" parent="1" vertex="1" value="学业预警与帮扶平台　PDM 物理模型" style="text;align=left;verticalAlign=middle;fontSize=34;fontStyle=1;fontColor=#162F45;fontFamily=Microsoft YaHei;">
+          <mxGeometry x="54" y="26" width="1240" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="scans" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#A04916;color:white;font-size:19px;font-weight:700&quot;&gt;　扫描批次　scans&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;P&lt;/b&gt;　id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;F&lt;/b&gt;　term_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;F&lt;/b&gt;　created_by　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　total　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　created　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　upgraded　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　created_at　DATETIME&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#D49C65;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="200" y="413.5" width="390" height="213" as="geometry" />
+        </mxCell>
+        <mxCell id="classes" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#22569D;color:white;font-size:19px;font-weight:700&quot;&gt;　行政班　classes&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;P&lt;/b&gt;　id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;U&lt;/b&gt;　name　VARCHAR(60)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;&lt;/b&gt;　entry_year　SMALLINT&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#83ACD9;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="1348" y="459.5" width="390" height="121" as="geometry" />
+        </mxCell>
+        <mxCell id="users" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#22569D;color:white;font-size:19px;font-weight:700&quot;&gt;　用户　users&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;P&lt;/b&gt;　id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;U&lt;/b&gt;　username　VARCHAR(40)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;&lt;/b&gt;　password_hash　VARCHAR(180)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;&lt;/b&gt;　name　VARCHAR(40)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;&lt;/b&gt;　role　ENUM&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;&lt;/b&gt;　enabled　BOOLEAN&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;&lt;/b&gt;　created_at　DATETIME&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#83ACD9;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="1922" y="413.5" width="390" height="213" as="geometry" />
+        </mxCell>
+        <mxCell id="audit_logs" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#3F566C;color:white;font-size:19px;font-weight:700&quot;&gt;　操作审计　audit_logs&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;P&lt;/b&gt;　id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;F&lt;/b&gt;　actor_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;&lt;/b&gt;　action　VARCHAR(60)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;&lt;/b&gt;　detail　VARCHAR(800)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;&lt;/b&gt;　created_at　DATETIME&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#9AAEBF;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="2496" y="436.5" width="390" height="167" as="geometry" />
+        </mxCell>
+        <mxCell id="sessions" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#3F566C;color:white;font-size:19px;font-weight:700&quot;&gt;　登录会话　sessions&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;P&lt;/b&gt;　token_hash　CHAR(64)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;F&lt;/b&gt;　user_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;I&lt;/b&gt;　expires_at　DATETIME&lt;/div&gt;&lt;div style=&quot;padding:0 12px;color:#3F566C;background:#F0F4F8;line-height:22px&quot;&gt;I (expires_at)&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#9AAEBF;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="3070" y="447.5" width="390" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="terms" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#006C65;color:white;font-size:19px;font-weight:700&quot;&gt;　学期　terms&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;P&lt;/b&gt;　id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;U&lt;/b&gt;　name　VARCHAR(40)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　start_date　DATE&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　end_date　DATE&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;U?&lt;/b&gt;　is_current　BOOLEAN&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#58AB9E;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="200" y="1016.5" width="390" height="167" as="geometry" />
+        </mxCell>
+        <mxCell id="snapshots" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#006C65;color:white;font-size:19px;font-weight:700&quot;&gt;　指标快照　snapshots&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;PU&lt;/b&gt;　id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;FU&lt;/b&gt;　term_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;FU&lt;/b&gt;　student_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;U&lt;/b&gt;　version　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　gpa　DECIMAL(3,2)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　failed　SMALLINT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　credits　DECIMAL(5,2)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　attendance　DECIMAL(5,2)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;F&lt;/b&gt;　created_by　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　created_at　DATETIME&lt;/div&gt;&lt;div style=&quot;padding:0 12px;color:#006C65;background:#E6F6F1;line-height:22px&quot;&gt;U (term_id, student_id, version)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;color:#006C65;background:#E6F6F1;line-height:22px&quot;&gt;U (id, term_id, student_id)&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#58AB9E;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="774" y="935" width="390" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="students" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#22569D;color:white;font-size:19px;font-weight:700&quot;&gt;　学生　students&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;PF&lt;/b&gt;　id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;U&lt;/b&gt;　student_no　VARCHAR(20)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;F&lt;/b&gt;　class_id　INT&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#83ACD9;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="1348" y="1039.5" width="390" height="121" as="geometry" />
+        </mxCell>
+        <mxCell id="alert_events" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#A04916;color:white;font-size:19px;font-weight:700&quot;&gt;　预警事件　alert_events&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;P&lt;/b&gt;　id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;F&lt;/b&gt;　alert_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;F&lt;/b&gt;　actor_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　action　VARCHAR(32)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　detail　VARCHAR(800)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　created_at　DATETIME&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#D49C65;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="1922" y="1005" width="390" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="notices" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#3F566C;color:white;font-size:19px;font-weight:700&quot;&gt;　站内通知　notices&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;P&lt;/b&gt;　id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;F&lt;/b&gt;　user_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;F&lt;/b&gt;　alert_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;&lt;/b&gt;　title　VARCHAR(80)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;&lt;/b&gt;　content　VARCHAR(800)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;I?&lt;/b&gt;　read_at　DATETIME&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#3F566C&quot;&gt;I&lt;/b&gt;　created_at　DATETIME&lt;/div&gt;&lt;div style=&quot;padding:0 12px;color:#3F566C;background:#F0F4F8;line-height:22px&quot;&gt;I (read_at, created_at)&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#9AAEBF;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="2496" y="981.5" width="390" height="237" as="geometry" />
+        </mxCell>
+        <mxCell id="mentors" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#22569D;color:white;font-size:19px;font-weight:700&quot;&gt;　帮扶人　mentors&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;PF&lt;/b&gt;　id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#22569D&quot;&gt;&lt;/b&gt;　title　VARCHAR(30)&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#83ACD9;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="3070" y="1051" width="390" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="reviews" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#6042A2;color:white;font-size:19px;font-weight:700&quot;&gt;　解除审批　reviews&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;P&lt;/b&gt;　id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;FU&lt;/b&gt;　evaluation_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;F&lt;/b&gt;　reviewer_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　decision　ENUM&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　comment　VARCHAR(500)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　created_at　DATETIME&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#A58ED0;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="3644" y="1005" width="390" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="alert_matches" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#A04916;color:white;font-size:19px;font-weight:700&quot;&gt;　命中依据　alert_matches&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;P&lt;/b&gt;　id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;FU&lt;/b&gt;　alert_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;FU&lt;/b&gt;　scan_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;F&lt;/b&gt;　snapshot_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;FU&lt;/b&gt;　rule_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　evidence　JSON&lt;/div&gt;&lt;div style=&quot;padding:0 12px;color:#A04916;background:#FFF2E6;line-height:22px&quot;&gt;U (alert_id, scan_id, rule_id)&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#D49C65;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="200" y="1573" width="390" height="214" as="geometry" />
+        </mxCell>
+        <mxCell id="alerts" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#A04916;color:white;font-size:19px;font-weight:700&quot;&gt;　预警单　alerts&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;P&lt;/b&gt;　id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;FU&lt;/b&gt;　student_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;FU&lt;/b&gt;　term_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;F&lt;/b&gt;　level_id　TINYINT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;F&lt;/b&gt;　snapshot_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;I&lt;/b&gt;　status　ENUM&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　reason　VARCHAR(500)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;&lt;/b&gt;　created_at　DATETIME&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;I&lt;/b&gt;　updated_at　DATETIME&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#A04916&quot;&gt;?&lt;/b&gt;　closed_at　DATETIME&lt;/div&gt;&lt;div style=&quot;padding:0 12px;color:#A04916;background:#FFF2E6;line-height:22px&quot;&gt;U (student_id, term_id)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;color:#A04916;background:#FFF2E6;line-height:22px&quot;&gt;I (status, updated_at)&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#D49C65;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="1348" y="1515" width="390" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="assignments" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#6042A2;color:white;font-size:19px;font-weight:700&quot;&gt;　派发单　assignments&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;P&lt;/b&gt;　id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;FU&lt;/b&gt;　alert_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;F&lt;/b&gt;　mentor_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;F&lt;/b&gt;　measure_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;F&lt;/b&gt;　assigned_by　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　plan　VARCHAR(500)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　due_date　DATE&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　created_at　DATETIME&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#A58ED0;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="3070" y="1562" width="390" height="236" as="geometry" />
+        </mxCell>
+        <mxCell id="evaluations" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#6042A2;color:white;font-size:19px;font-weight:700&quot;&gt;　效果评估　evaluations&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;P&lt;/b&gt;　id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;F&lt;/b&gt;　assignment_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　summary　VARCHAR(500)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　score　TINYINT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　created_at　DATETIME&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#A58ED0;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="3644" y="1596.5" width="390" height="167" as="geometry" />
+        </mxCell>
+        <mxCell id="rules" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#006C65;color:white;font-size:19px;font-weight:700&quot;&gt;　预警规则　rules&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;P&lt;/b&gt;　id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;U&lt;/b&gt;　name　VARCHAR(60)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;F&lt;/b&gt;　level_id　TINYINT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　logic_mode　ENUM&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　enabled　BOOLEAN&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　updated_at　DATETIME&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#58AB9E;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="200" y="2095.4" width="390" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="levels" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#006C65;color:white;font-size:19px;font-weight:700&quot;&gt;　风险等级　levels&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;P&lt;/b&gt;　id　TINYINT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;U&lt;/b&gt;　name　VARCHAR(20)&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#58AB9E;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="774" y="2141.4" width="390" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="rule_conditions" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#006C65;color:white;font-size:19px;font-weight:700&quot;&gt;　规则条件　rule_conditions&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;P&lt;/b&gt;　id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;FU&lt;/b&gt;　rule_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;FU&lt;/b&gt;　metric　VARCHAR(16)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;U&lt;/b&gt;　op　ENUM&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;U&lt;/b&gt;　threshold　DECIMAL(5,2)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;color:#006C65;background:#E6F6F1;line-height:22px&quot;&gt;U (rule_id, metric, op, threshold)&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#58AB9E;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="774" y="2477.7" width="390" height="191" as="geometry" />
+        </mxCell>
+        <mxCell id="indicators" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#006C65;color:white;font-size:19px;font-weight:700&quot;&gt;　指标字典　indicators&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;P&lt;/b&gt;　code　VARCHAR(16)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;U&lt;/b&gt;　name　VARCHAR(30)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　max_value　DECIMAL(5,2)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#006C65&quot;&gt;&lt;/b&gt;　unit　VARCHAR(8)&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#58AB9E;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="1348" y="2501.2" width="390" height="144" as="geometry" />
+        </mxCell>
+        <mxCell id="measures" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#6042A2;color:white;font-size:19px;font-weight:700&quot;&gt;　帮扶措施　measures&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;P&lt;/b&gt;　id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;U&lt;/b&gt;　name　VARCHAR(60)&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#A58ED0;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="2496" y="2321.2" width="390" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="records" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#6042A2;color:white;font-size:19px;font-weight:700&quot;&gt;　跟踪记录　records&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;P&lt;/b&gt;　id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;F&lt;/b&gt;　assignment_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　content　VARCHAR(500)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　progress　TINYINT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　created_at　DATETIME&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#A58ED0;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="3070" y="2286.7" width="390" height="167" as="geometry" />
+        </mxCell>
+        <mxCell id="feedback" parent="1" vertex="1" value="&lt;div style=&quot;line-height:35px;background:#6042A2;color:white;font-size:19px;font-weight:700&quot;&gt;　学生反馈　feedback&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;P&lt;/b&gt;　id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;F&lt;/b&gt;　assignment_id　INT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　content　VARCHAR(500)&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　rating　TINYINT&lt;/div&gt;&lt;div style=&quot;padding:0 12px;line-height:22px&quot;&gt;&lt;b style=&quot;color:#6042A2&quot;&gt;&lt;/b&gt;　created_at　DATETIME&lt;/div&gt;" style="html=1;align=left;verticalAlign=top;spacing=0;fontSize=15;fontFamily=Microsoft YaHei;fillColor=#FFFFFF;strokeColor=#A58ED0;fontColor=#223A50;strokeWidth=2;">
+          <mxGeometry x="3644" y="2286.7" width="390" height="167" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_scan_author" value="发起" parent="1" edge="1" source="users" target="scans" style="exitX=0.367538;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="2065.34" y="201" />
+              <mxPoint x="395" y="201" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_snapshot_author" value="录入" parent="1" edge="1" source="users" target="snapshots" style="exitX=0.0;exitY=0.323005;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.215794" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1841.48" y="482.3" />
+              <mxPoint x="1841.48" y="322.8" />
+              <mxPoint x="969" y="322.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_student_user" value="对应" parent="1" edge="1" source="users" target="students" style="exitX=0.0;exitY=0.676995;exitPerimeter=0;entryX=0.661897;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToOne;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.114986" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1841.48" y="557.7" />
+              <mxPoint x="1841.48" y="804.2" />
+              <mxPoint x="1606.14" y="804.2" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_student_class" value="包含" parent="1" edge="1" source="classes" target="students" style="exitX=0.338103;exitY=1.0;exitPerimeter=0;entryX=0.338103;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_audit_actor" value="记录" parent="1" edge="1" source="users" target="audit_logs" style="exitX=1.0;exitY=0.323005;exitPerimeter=0;entryX=0.0;entryY=0.274251;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_session_user" value="建立" parent="1" edge="1" source="users" target="sessions" style="exitX=0.882667;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.028003" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="2266.24" y="322.8" />
+              <mxPoint x="3265" y="322.8" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_review_admin" value="审批" parent="1" edge="1" source="users" target="reviews" style="exitX=0.632462;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.220147" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="2168.66" y="201" />
+              <mxPoint x="3839" y="201" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_mentor_user" value="对应" parent="1" edge="1" source="users" target="mentors" style="exitX=1.0;exitY=0.676995;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToOne;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.068976" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="2409.74" y="557.7" />
+              <mxPoint x="2409.74" y="705.6" />
+              <mxPoint x="3265" y="705.6" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_assign_admin" value="派发" parent="1" edge="1" source="users" target="assignments" style="exitX=0.794359;exitY=1.0;exitPerimeter=0;entryX=0.220359;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.420103" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="2231.8" y="792.6" />
+              <mxPoint x="2978" y="792.6" />
+              <mxPoint x="2978" y="1378.4" />
+              <mxPoint x="3155.94" y="1378.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_notice_user" value="接收" parent="1" edge="1" source="users" target="notices" style="exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.181485" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="2117" y="888.3" />
+              <mxPoint x="2691" y="888.3" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_event_actor" value="操作" parent="1" edge="1" source="users" target="alert_events" style="exitX=0.205641;exitY=1.0;exitPerimeter=0;entryX=0.205641;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_scan_term" value="包含" parent="1" edge="1" source="terms" target="scans" style="exitX=0.5;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_hit_scan" value="产生" parent="1" edge="1" source="scans" target="alert_matches" style="exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="79.3" y="520" />
+              <mxPoint x="79.3" y="1680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_snapshot_term" value="归档" parent="1" edge="1" source="terms" target="snapshots" style="exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_alert_term" value="涵盖" parent="1" edge="1" source="terms" target="alerts" style="exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.161487;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.195988" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="395" y="1471.2" />
+              <mxPoint x="1410.98" y="1471.2" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_alert_snapshot" value="定级" parent="1" edge="1" source="snapshots" target="alerts" style="exitX=0.691333;exitY=1.0;exitPerimeter=0;entryX=0.396974;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToOne;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.114495" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1043.62" y="1349.4" />
+              <mxPoint x="1502.82" y="1349.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_hit_snapshot" value="取证" parent="1" edge="1" source="snapshots" target="alert_matches" style="exitX=0.308667;exitY=1.0;exitPerimeter=0;entryX=1.0;entryY=0.31028;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.551578" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="894.38" y="1639.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_snapshot_student" value="具有" parent="1" edge="1" source="students" target="snapshots" style="exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_alert_student" value="关联" parent="1" edge="1" source="students" target="alerts" style="exitX=0.632462;exitY=1.0;exitPerimeter=0;entryX=0.632462;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_event_alert" value="记载" parent="1" edge="1" source="alerts" target="alert_events" style="exitX=0.867949;exitY=0.0;exitPerimeter=0;entryX=0.205641;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.017618" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1686.5" y="1349.4" />
+              <mxPoint x="2002.2" y="1349.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_notice_alert" value="触发" parent="1" edge="1" source="alerts" target="notices" style="exitX=1.0;exitY=0.37697;exitPerimeter=0;entryX=0.5;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.306354" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="2691" y="1639.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_assign_alert" value="安排" parent="1" edge="1" source="alerts" target="assignments" style="exitX=1.0;exitY=0.62303;exitPerimeter=0;entryX=0.0;entryY=0.672034;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToOne;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_hit_alert" value="追溯" parent="1" edge="1" source="alerts" target="alert_matches" style="exitX=0.0;exitY=0.62303;exitPerimeter=0;entryX=1.0;entryY=0.68972;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_alert_level" value="标识" parent="1" edge="1" source="levels" target="alerts" style="exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.5;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.476808" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1543" y="2190.4" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_rule_level" value="定义" parent="1" edge="1" source="levels" target="rules" style="exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_condition_rule" value="包含" parent="1" edge="1" source="rules" target="rule_conditions" style="exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.431614" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="395" y="2573.2" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_condition_metric" value="限定" parent="1" edge="1" source="indicators" target="rule_conditions" style="exitX=0.0;exitY=0.5;exitPerimeter=0;entryX=1.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_hit_rule" value="命中" parent="1" edge="1" source="rules" target="alert_matches" style="exitX=0.5;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_assign_mentor" value="承接" parent="1" edge="1" source="mentors" target="assignments" style="exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_eval_assignment" value="评估" parent="1" edge="1" source="assignments" target="evaluations" style="exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_review_eval" value="送审" parent="1" edge="1" source="evaluations" target="reviews" style="exitX=0.5;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToOne;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_assign_measure" value="用于" parent="1" edge="1" source="measures" target="assignments" style="exitX=0.5;exitY=0.0;exitPerimeter=0;entryX=0.205641;entryY=1.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.123371" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="2691" y="1999" />
+              <mxPoint x="3150.2" y="1999" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk_record_assignment" value="跟踪" parent="1" edge="1" source="assignments" target="records" style="exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="0.0" y="0" as="geometry" />
+        </mxCell>
+        <mxCell id="fk_feedback_assignment" value="反馈" parent="1" edge="1" source="assignments" target="feedback" style="exitX=0.794359;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;edgeStyle=none;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=14;endSize=14;strokeWidth=2;strokeColor=#526B80;fontColor=#49647A;fontSize=18;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" x="-0.091465" y="0" as="geometry">
+            <Array as="points">
+              <mxPoint x="3379.8" y="1999" />
+              <mxPoint x="3839" y="1999" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

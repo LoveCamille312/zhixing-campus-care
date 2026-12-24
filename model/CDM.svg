@@ -1,0 +1,485 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2130" height="1564" viewBox="0 0 2130 1564">
+<rect x="0" y="0" width="2130" height="1564" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="54" y="54" fill="#162F45" font-size="34" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">学业预警与帮扶平台</text>
+<text x="54" y="96" fill="#49647A" font-size="23" font-weight="400" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">概念数据模型   CDM     /     23 个实体，34 条联系</text>
+<circle cx="766" cy="42" r="8" fill="#22569D" stroke="none" stroke-width="1"/>
+<text x="784" y="50" fill="#22569D" font-size="23" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">用户与组织</text>
+<circle cx="970" cy="42" r="8" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="988" y="50" fill="#006C65" font-size="23" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">指标与规则</text>
+<circle cx="1174" cy="42" r="8" fill="#A04916" stroke="none" stroke-width="1"/>
+<text x="1192" y="50" fill="#A04916" font-size="23" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">学业预警</text>
+<circle cx="1378" cy="42" r="8" fill="#6042A2" stroke="none" stroke-width="1"/>
+<text x="1396" y="50" fill="#6042A2" font-size="23" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">帮扶与审批</text>
+<circle cx="1582" cy="42" r="8" fill="#3F566C" stroke="none" stroke-width="1"/>
+<text x="1600" y="50" fill="#3F566C" font-size="23" font-weight="700" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">消息与审计</text>
+<polyline points="54,116 2076,116" stroke="#DCE5ED" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="relation-fk_scan_author" data-from="users" data-to="scans"><title>fk_scan_author   users → scans</title>
+<polyline points="1079.54,284 1079.54,167 224,167 224,284" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1079.54,284 1079.54,167 224,167 224,284" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1071.54,276 1087.54,276" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1071.54,269 1087.54,269" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="216,284 224,270 232,284" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="224" cy="263" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_snapshot_author" data-from="users" data-to="snapshots"><title>fk_snapshot_author   users → snapshots</title>
+<polyline points="1014.5,312.5 964.88,312.5 964.88,230 518,230 518,584" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1014.5,312.5 964.88,312.5 964.88,230 518,230 518,584" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1006.5,320.5 1006.5,304.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="999.5,320.5 999.5,304.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="510,584 518,570 526,584" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="518" cy="563" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_student_user" data-from="users" data-to="students"><title>fk_student_user   users → students</title>
+<polyline points="1014.5,351.5 964.88,351.5 964.88,479 844.34,479 844.34,584" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1014.5,351.5 964.88,351.5 964.88,479 844.34,479 844.34,584" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1006.5,359.5 1006.5,343.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="999.5,359.5 999.5,343.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="836.34,576 852.34,576" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="844.34" cy="563" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_student_class" data-from="classes" data-to="students"><title>fk_student_class   classes → students</title>
+<polyline points="779.66,380 779.66,584" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="779.66,380 779.66,584" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="787.66,388 771.66,388" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="787.66,395 771.66,395" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="771.66,584 779.66,570 787.66,584" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="779.66" cy="563" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_audit_actor" data-from="users" data-to="audit_logs"><title>fk_audit_actor   users → audit_logs</title>
+<polyline points="1197.5,312.5 1308.5,312.5" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1197.5,312.5 1308.5,312.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1205.5,304.5 1205.5,320.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1212.5,304.5 1212.5,320.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1308.5,320.5 1294.5,312.5 1308.5,304.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1287.5" cy="312.5" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_session_user" data-from="users" data-to="sessions"><title>fk_session_user   users → sessions</title>
+<polyline points="1182.44,284 1182.44,230 1694,230 1694,284" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1182.44,284 1182.44,230 1694,230 1694,284" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1174.44,276 1190.44,276" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1174.44,269 1190.44,269" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1686,284 1694,270 1702,284" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1694" cy="263" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_review_admin" data-from="users" data-to="reviews"><title>fk_review_admin   users → reviews</title>
+<polyline points="1132.46,284 1132.46,167 1988,167 1988,584" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1132.46,284 1132.46,167 1988,167 1988,584" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1124.46,276 1140.46,276" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1124.46,269 1140.46,269" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1980,584 1988,570 1996,584" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1988" cy="563" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_mentor_user" data-from="users" data-to="mentors"><title>fk_mentor_user   users → mentors</title>
+<polyline points="1197.5,351.5 1255.94,351.5 1255.94,428 1694,428 1694,584" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1197.5,351.5 1255.94,351.5 1255.94,428 1694,428 1694,584" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1205.5,343.5 1205.5,359.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1212.5,343.5 1212.5,359.5" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1686,576 1702,576" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1694" cy="563" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_assign_admin" data-from="users" data-to="assignments"><title>fk_assign_admin   users → assignments</title>
+<polyline points="1164.8,380 1164.8,473 1547,473 1547,776 1638.14,776 1638.14,884" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1164.8,380 1164.8,473 1547,473 1547,776 1638.14,776 1638.14,884" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1172.8,388 1156.8,388" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1172.8,395 1156.8,395" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1630.14,884 1638.14,870 1646.14,884" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1638.14" cy="863" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_notice_user" data-from="users" data-to="notices"><title>fk_notice_user   users → notices</title>
+<polyline points="1106,380 1106,522.5 1400,522.5 1400,584" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1106,380 1106,522.5 1400,522.5 1400,584" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1114,388 1098,388" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1114,395 1098,395" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1392,584 1400,570 1408,584" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1400" cy="563" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_event_actor" data-from="users" data-to="alert_events"><title>fk_event_actor   users → alert_events</title>
+<polyline points="1047.2,380 1047.2,584" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1047.2,380 1047.2,584" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1055.2,388 1039.2,388" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1055.2,395 1039.2,395" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1039.2,584 1047.2,570 1055.2,584" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1047.2" cy="563" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_scan_term" data-from="terms" data-to="scans"><title>fk_scan_term   terms → scans</title>
+<polyline points="224,584 224,380" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="224,584 224,380" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="216,576 232,576" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="216,569 232,569" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="232,380 224,394 216,380" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="224" cy="401" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_hit_scan" data-from="scans" data-to="alert_matches"><title>fk_hit_scan   scans → alert_matches</title>
+<polyline points="132.5,332 62.3,332 62.3,932 132.5,932" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="132.5,332 62.3,332 62.3,932 132.5,932" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="124.5,340 124.5,324" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="117.5,340 117.5,324" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="132.5,940 118.5,932 132.5,924" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="111.5" cy="932" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_snapshot_term" data-from="terms" data-to="snapshots"><title>fk_snapshot_term   terms → snapshots</title>
+<polyline points="315.5,632 426.5,632" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="315.5,632 426.5,632" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="323.5,624 323.5,640" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="330.5,624 330.5,640" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="426.5,640 412.5,632 426.5,624" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="405.5" cy="632" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_alert_term" data-from="terms" data-to="alerts"><title>fk_alert_term   terms → alerts</title>
+<polyline points="224,680 224,824 744.38,824 744.38,884" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="224,680 224,824 744.38,824 744.38,884" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="232,688 216,688" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="232,695 216,695" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="736.38,884 744.38,870 752.38,884" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="744.38" cy="863" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_alert_snapshot" data-from="snapshots" data-to="alerts"><title>fk_alert_snapshot   snapshots → alerts</title>
+<polyline points="556.22,680 556.22,761 791.42,761 791.42,884" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="556.22,680 556.22,761 791.42,761 791.42,884" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="564.22,688 548.22,688" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="564.22,695 548.22,695" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="783.42,876 799.42,876" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="791.42" cy="863" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_hit_snapshot" data-from="snapshots" data-to="alert_matches"><title>fk_hit_snapshot   snapshots → alert_matches</title>
+<polyline points="479.78,680 479.78,911 315.5,911" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="479.78,680 479.78,911 315.5,911" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="487.78,688 471.78,688" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="487.78,695 471.78,695" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="315.5,903 329.5,911 315.5,919" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="336.5" cy="911" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_snapshot_student" data-from="students" data-to="snapshots"><title>fk_snapshot_student   students → snapshots</title>
+<polyline points="720.5,632 609.5,632" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="720.5,632 609.5,632" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="712.5,640 712.5,624" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="705.5,640 705.5,624" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="609.5,624 623.5,632 609.5,640" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="630.5" cy="632" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_alert_student" data-from="students" data-to="alerts"><title>fk_alert_student   students → alerts</title>
+<polyline points="838.46,680 838.46,884" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="838.46,680 838.46,884" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="846.46,688 830.46,688" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="846.46,695 830.46,695" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="830.46,884 838.46,870 846.46,884" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="838.46" cy="863" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_event_alert" data-from="alerts" data-to="alert_events"><title>fk_event_alert   alerts → alert_events</title>
+<polyline points="885.5,884 885.5,761 1047.2,761 1047.2,680" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="885.5,884 885.5,761 1047.2,761 1047.2,680" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="877.5,876 893.5,876" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="877.5,869 893.5,869" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1055.2,680 1047.2,694 1039.2,680" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1047.2" cy="701" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_notice_alert" data-from="alerts" data-to="notices"><title>fk_notice_alert   alerts → notices</title>
+<polyline points="903.5,911 1400,911 1400,680" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="903.5,911 1400,911 1400,680" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="911.5,903 911.5,919" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="918.5,903 918.5,919" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1408,680 1400,694 1392,680" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1400" cy="701" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_assign_alert" data-from="alerts" data-to="assignments"><title>fk_assign_alert   alerts → assignments</title>
+<polyline points="903.5,953 1602.5,953" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="903.5,953 1602.5,953" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="911.5,945 911.5,961" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="918.5,945 918.5,961" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1594.5,961 1594.5,945" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1581.5" cy="953" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_hit_alert" data-from="alerts" data-to="alert_matches"><title>fk_hit_alert   alerts → alert_matches</title>
+<polyline points="720.5,953 315.5,953" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="720.5,953 315.5,953" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="712.5,961 712.5,945" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="705.5,961 705.5,945" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="315.5,945 329.5,953 315.5,961" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="336.5" cy="953" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_alert_level" data-from="levels" data-to="alerts"><title>fk_alert_level   levels → alerts</title>
+<polyline points="609.5,1196 812,1196 812,980" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="609.5,1196 812,1196 812,980" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="617.5,1188 617.5,1204" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="624.5,1188 624.5,1204" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="820,980 812,994 804,980" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="812" cy="1001" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_rule_level" data-from="levels" data-to="rules"><title>fk_rule_level   levels → rules</title>
+<polyline points="426.5,1196 315.5,1196" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="426.5,1196 315.5,1196" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="418.5,1204 418.5,1188" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="411.5,1204 411.5,1188" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="315.5,1188 329.5,1196 315.5,1204" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="336.5" cy="1196" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_condition_rule" data-from="rules" data-to="rule_conditions"><title>fk_condition_rule   rules → rule_conditions</title>
+<polyline points="224,1244 224,1394 426.5,1394" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="224,1244 224,1394 426.5,1394" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="232,1252 216,1252" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="232,1259 216,1259" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="426.5,1402 412.5,1394 426.5,1386" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="405.5" cy="1394" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_condition_metric" data-from="indicators" data-to="rule_conditions"><title>fk_condition_metric   indicators → rule_conditions</title>
+<polyline points="720.5,1394 609.5,1394" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="720.5,1394 609.5,1394" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="712.5,1402 712.5,1386" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="705.5,1402 705.5,1386" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="609.5,1386 623.5,1394 609.5,1402" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="630.5" cy="1394" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_hit_rule" data-from="rules" data-to="alert_matches"><title>fk_hit_rule   rules → alert_matches</title>
+<polyline points="224,1148 224,980" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="224,1148 224,980" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="216,1140 232,1140" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="216,1133 232,1133" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="232,980 224,994 216,980" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="224" cy="1001" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_assign_mentor" data-from="mentors" data-to="assignments"><title>fk_assign_mentor   mentors → assignments</title>
+<polyline points="1694,680 1694,884" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1694,680 1694,884" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1702,688 1686,688" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1702,695 1686,695" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1686,884 1694,870 1702,884" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1694" cy="863" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_eval_assignment" data-from="assignments" data-to="evaluations"><title>fk_eval_assignment   assignments → evaluations</title>
+<polyline points="1785.5,932 1896.5,932" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1785.5,932 1896.5,932" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1793.5,924 1793.5,940" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1800.5,924 1800.5,940" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1896.5,940 1882.5,932 1896.5,924" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1875.5" cy="932" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_review_eval" data-from="evaluations" data-to="reviews"><title>fk_review_eval   evaluations → reviews</title>
+<polyline points="1988,884 1988,680" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1988,884 1988,680" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1980,876 1996,876" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1980,869 1996,869" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1996,688 1980,688" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1988" cy="701" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_assign_measure" data-from="measures" data-to="assignments"><title>fk_assign_measure   measures → assignments</title>
+<polyline points="1400,1241 1400,1097 1635.2,1097 1635.2,980" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1400,1241 1400,1097 1635.2,1097 1635.2,980" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1392,1233 1408,1233" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1392,1226 1408,1226" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1643.2,980 1635.2,994 1627.2,980" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1635.2" cy="1001" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_record_assignment" data-from="assignments" data-to="records"><title>fk_record_assignment   assignments → records</title>
+<polyline points="1694,980 1694,1241" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1694,980 1694,1241" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1702,988 1686,988" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1702,995 1686,995" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1686,1241 1694,1227 1702,1241" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1694" cy="1220" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<g id="relation-fk_feedback_assignment" data-from="assignments" data-to="feedback"><title>fk_feedback_assignment   assignments → feedback</title>
+<polyline points="1752.8,980 1752.8,1097 1988,1097 1988,1241" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1752.8,980 1752.8,1097 1988,1097 1988,1241" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1760.8,988 1744.8,988" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1760.8,995 1744.8,995" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1980,1241 1988,1227 1996,1241" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1988" cy="1220" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+</g>
+<rect x="626.77" y="152" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="651.77" y="174" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">发起</text>
+<rect x="716.44" y="215" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="741.44" y="237" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">录入</text>
+<rect x="879.61" y="464" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="904.61" y="486" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">对应</text>
+<rect x="754.66" y="467" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="779.66" y="489" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">包含</text>
+<rect x="1228" y="297.5" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1253" y="319.5" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">记录</text>
+<rect x="1413.22" y="215" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1438.22" y="237" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">建立</text>
+<rect x="1535.23" y="152" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1560.23" y="174" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">审批</text>
+<rect x="1449.97" y="413" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1474.97" y="435" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">对应</text>
+<rect x="1330.9" y="458" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1355.9" y="480" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">派发</text>
+<rect x="1228" y="507.5" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1253" y="529.5" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">接收</text>
+<rect x="1022.2" y="467" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1047.2" y="489" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">操作</text>
+<rect x="199" y="467" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="224" y="489" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">包含</text>
+<rect x="37.3" y="617" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="62.3" y="639" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">产生</text>
+<rect x="346" y="617" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="371" y="639" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">归档</text>
+<rect x="329.1" y="809" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="354.1" y="831" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">涵盖</text>
+<rect x="648.82" y="746" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="673.82" y="768" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">定级</text>
+<rect x="372.64" y="896" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="397.64" y="918" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">取证</text>
+<rect x="640" y="617" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="665" y="639" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">具有</text>
+<rect x="813.46" y="767" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="838.46" y="789" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">关联</text>
+<rect x="941.35" y="746" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="966.35" y="768" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">记载</text>
+<rect x="1126.75" y="896" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1151.75" y="918" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">触发</text>
+<rect x="1228" y="938" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1253" y="960" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">安排</text>
+<rect x="493" y="938" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="518" y="960" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">追溯</text>
+<rect x="685.75" y="1181" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="710.75" y="1203" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">标识</text>
+<rect x="346" y="1181" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="371" y="1203" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">定义</text>
+<rect x="300.25" y="1379" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="325.25" y="1401" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">包含</text>
+<rect x="640" y="1379" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="665" y="1401" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">限定</text>
+<rect x="199" y="1049" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="224" y="1071" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">命中</text>
+<rect x="1669" y="767" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1694" y="789" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">承接</text>
+<rect x="1816" y="917" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1841" y="939" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">评估</text>
+<rect x="1963" y="767" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1988" y="789" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">送审</text>
+<rect x="1492.6" y="1082" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1517.6" y="1104" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">用于</text>
+<rect x="1669" y="1095.5" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1694" y="1117.5" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">跟踪</text>
+<rect x="1845.4" y="1082" width="50" height="30" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="1870.4" y="1104" fill="#49647A" font-size="19" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">反馈</text>
+<g id="entity-scans" data-key="scans"><title>扫描批次  记录每次批量判定的发起人、学期、扫描人数、新增数和升级数。</title>
+<rect x="132.5" y="284" width="183" height="96" rx="11" fill="#FFF2E6" stroke="#D49C65" stroke-width="2.3"/>
+<text x="224" y="328" fill="#A04916" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">扫描批次</text>
+<text x="224" y="359" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">时间、扫描人数</text>
+</g>
+<g id="entity-classes" data-key="classes"><title>行政班  行政班是学生分组和统计的基础。</title>
+<rect x="720.5" y="284" width="183" height="96" rx="11" fill="#EAF3FF" stroke="#83ACD9" stroke-width="2.3"/>
+<text x="812" y="328" fill="#22569D" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">行政班</text>
+<text x="812" y="359" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">班名、入学年</text>
+</g>
+<g id="entity-users" data-key="users"><title>用户  管理员、学生和帮扶人共用登录身份。角色与启用标记控制权限。</title>
+<rect x="1014.5" y="284" width="183" height="96" rx="11" fill="#EAF3FF" stroke="#83ACD9" stroke-width="2.3"/>
+<text x="1106" y="328" fill="#22569D" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">用户</text>
+<text x="1106" y="359" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">登录名、角色</text>
+</g>
+<g id="entity-audit_logs" data-key="audit_logs"><title>操作审计  保留跨业务操作的执行人、发生时间和变更摘要。</title>
+<rect x="1308.5" y="284" width="183" height="96" rx="11" fill="#F0F4F8" stroke="#9AAEBF" stroke-width="2.3"/>
+<text x="1400" y="328" fill="#3F566C" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">操作审计</text>
+<text x="1400" y="359" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">操作、变更摘要</text>
+</g>
+<g id="entity-sessions" data-key="sessions"><title>登录会话  仅保存会话令牌的摘要，过期或失效后拒绝访问。</title>
+<rect x="1602.5" y="284" width="183" height="96" rx="11" fill="#F0F4F8" stroke="#9AAEBF" stroke-width="2.3"/>
+<text x="1694" y="328" fill="#3F566C" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">登录会话</text>
+<text x="1694" y="359" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">令牌摘要、到期日</text>
+</g>
+<g id="entity-terms" data-key="terms"><title>学期  当前学期标志为 1，历史学期为 NULL。唯一约束允许至多一个当前学期。</title>
+<rect x="132.5" y="584" width="183" height="96" rx="11" fill="#E6F6F1" stroke="#58AB9E" stroke-width="2.3"/>
+<text x="224" y="628" fill="#006C65" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">学期</text>
+<text x="224" y="659" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">起止日期</text>
+</g>
+<g id="entity-snapshots" data-key="snapshots"><title>指标快照  按学生和学期追加版本，记录 GPA、挂科数、学分完成率与出勤率。</title>
+<rect x="426.5" y="584" width="183" height="96" rx="11" fill="#E6F6F1" stroke="#58AB9E" stroke-width="2.3"/>
+<text x="518" y="628" fill="#006C65" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">指标快照</text>
+<text x="518" y="659" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">版本、四项指标</text>
+</g>
+<g id="entity-students" data-key="students"><title>学生  复用用户主键，每位学生具有唯一学号，归属一个行政班。</title>
+<rect x="720.5" y="584" width="183" height="96" rx="11" fill="#EAF3FF" stroke="#83ACD9" stroke-width="2.3"/>
+<text x="812" y="628" fill="#22569D" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">学生</text>
+<text x="812" y="659" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">学号、班级</text>
+</g>
+<g id="entity-alert_events" data-key="alert_events"><title>预警事件  按发生时间记录单个预警案例的操作与说明。</title>
+<rect x="1014.5" y="584" width="183" height="96" rx="11" fill="#FFF2E6" stroke="#D49C65" stroke-width="2.3"/>
+<text x="1106" y="628" fill="#A04916" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">预警事件</text>
+<text x="1106" y="659" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">操作人、详情</text>
+</g>
+<g id="entity-notices" data-key="notices"><title>站内通知  按用户保存预警相关消息，未读时已读时间为空。</title>
+<rect x="1308.5" y="584" width="183" height="96" rx="11" fill="#F0F4F8" stroke="#9AAEBF" stroke-width="2.3"/>
+<text x="1400" y="628" fill="#3F566C" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">站内通知</text>
+<text x="1400" y="659" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">收件人、标题</text>
+</g>
+<g id="entity-mentors" data-key="mentors"><title>帮扶人  复用用户主键，记录导师、学长或教师等类型。</title>
+<rect x="1602.5" y="584" width="183" height="96" rx="11" fill="#EAF3FF" stroke="#83ACD9" stroke-width="2.3"/>
+<text x="1694" y="628" fill="#22569D" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">帮扶人</text>
+<text x="1694" y="659" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">帮扶人类型</text>
+</g>
+<g id="entity-reviews" data-key="reviews"><title>解除审批  每份评估至多对应一次审批，保留审批人、时间、决定和意见。</title>
+<rect x="1896.5" y="584" width="183" height="96" rx="11" fill="#F3EEFF" stroke="#A58ED0" stroke-width="2.3"/>
+<text x="1988" y="628" fill="#6042A2" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">解除审批</text>
+<text x="1988" y="659" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">决定、意见</text>
+</g>
+<g id="entity-alert_matches" data-key="alert_matches"><title>命中依据  关联批次、规则、快照与预警单。证据保留当次规则内容，供事后复核。</title>
+<rect x="132.5" y="884" width="183" height="96" rx="11" fill="#FFF2E6" stroke="#D49C65" stroke-width="2.3"/>
+<text x="224" y="928" fill="#A04916" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">命中依据</text>
+<text x="224" y="959" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">规则及实测值</text>
+</g>
+<g id="entity-alerts" data-key="alerts"><title>预警单  每名学生每学期至多一单。复合外键保证定级所用快照与学生、学期一致。</title>
+<rect x="720.5" y="884" width="183" height="96" rx="11" fill="#FFF2E6" stroke="#D49C65" stroke-width="2.3"/>
+<text x="812" y="928" fill="#A04916" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">预警单</text>
+<text x="812" y="959" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">等级、处理状态</text>
+</g>
+<g id="entity-assignments" data-key="assignments"><title>派发单  一个预警单至多派发一次。派发单指定帮扶人、措施、计划和截止日期。</title>
+<rect x="1602.5" y="884" width="183" height="96" rx="11" fill="#F3EEFF" stroke="#A58ED0" stroke-width="2.3"/>
+<text x="1694" y="928" fill="#6042A2" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">派发单</text>
+<text x="1694" y="959" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">计划、截止日</text>
+</g>
+<g id="entity-evaluations" data-key="evaluations"><title>效果评估  帮扶人申请解除预警时提交，驳回后可再次评估。</title>
+<rect x="1896.5" y="884" width="183" height="96" rx="11" fill="#F3EEFF" stroke="#A58ED0" stroke-width="2.3"/>
+<text x="1988" y="928" fill="#6042A2" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">效果评估</text>
+<text x="1988" y="959" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">说明、评分</text>
+</g>
+<g id="entity-rules" data-key="rules"><title>预警规则  一条启用规则按全部满足或任一满足组合条件，命中后给出风险级别。</title>
+<rect x="132.5" y="1148" width="183" height="96" rx="11" fill="#E6F6F1" stroke="#58AB9E" stroke-width="2.3"/>
+<text x="224" y="1192" fill="#006C65" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">预警规则</text>
+<text x="224" y="1223" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">组合方式、等级</text>
+</g>
+<g id="entity-levels" data-key="levels"><title>风险等级  以数值 1、2、3 依次表示黄色、橙色、红色风险。</title>
+<rect x="426.5" y="1148" width="183" height="96" rx="11" fill="#E6F6F1" stroke="#58AB9E" stroke-width="2.3"/>
+<text x="518" y="1192" fill="#006C65" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">风险等级</text>
+<text x="518" y="1223" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">等级号、名称</text>
+</g>
+<g id="entity-rule_conditions" data-key="rule_conditions"><title>规则条件  将一项指标及其比较条件绑定到规则。同一规则不重复保存相同条件。</title>
+<rect x="426.5" y="1346" width="183" height="96" rx="11" fill="#E6F6F1" stroke="#58AB9E" stroke-width="2.3"/>
+<text x="518" y="1390" fill="#006C65" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">规则条件</text>
+<text x="518" y="1421" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">比较符、阈值</text>
+</g>
+<g id="entity-indicators" data-key="indicators"><title>指标字典  记录四种可用于条件比较的指标、单位和上限。</title>
+<rect x="720.5" y="1346" width="183" height="96" rx="11" fill="#E6F6F1" stroke="#58AB9E" stroke-width="2.3"/>
+<text x="812" y="1390" fill="#006C65" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">指标字典</text>
+<text x="812" y="1421" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">代码、单位</text>
+</g>
+<g id="entity-measures" data-key="measures"><title>帮扶措施  可在派发时选择的帮扶措施目录。</title>
+<rect x="1308.5" y="1241" width="183" height="96" rx="11" fill="#F3EEFF" stroke="#A58ED0" stroke-width="2.3"/>
+<text x="1400" y="1285" fill="#6042A2" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">帮扶措施</text>
+<text x="1400" y="1316" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">措施名称</text>
+</g>
+<g id="entity-records" data-key="records"><title>跟踪记录  帮扶人追加的过程记录，每条记录包含当时的完成进度。</title>
+<rect x="1602.5" y="1241" width="183" height="96" rx="11" fill="#F3EEFF" stroke="#A58ED0" stroke-width="2.3"/>
+<text x="1694" y="1285" fill="#6042A2" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">跟踪记录</text>
+<text x="1694" y="1316" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">内容、进度</text>
+</g>
+<g id="entity-feedback" data-key="feedback"><title>学生反馈  由被帮扶学生提交，评分范围为 1 到 5。</title>
+<rect x="1896.5" y="1241" width="183" height="96" rx="11" fill="#F3EEFF" stroke="#A58ED0" stroke-width="2.3"/>
+<text x="1988" y="1285" fill="#6042A2" font-size="27" font-weight="700" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">学生反馈</text>
+<text x="1988" y="1316" fill="#49647A" font-size="18" font-weight="400" text-anchor="middle" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">内容、满意度</text>
+</g>
+<polyline points="54,1486 2076,1486" stroke="#DCE5ED" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="57,1524 119,1524" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="65,1516 65,1532" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="72,1516 72,1532" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="134" y="1532" fill="#49647A" font-size="22" font-weight="400" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">恰好 1</text>
+<polyline points="244,1524 306,1524" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="252,1516 252,1532" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="265" cy="1524" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+<text x="321" y="1532" fill="#49647A" font-size="22" font-weight="400" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">0 或 1</text>
+<polyline points="431,1524 493,1524" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="431,1516 445,1524 431,1532" stroke="#526B80" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="452" cy="1524" r="5.5" fill="#FFFFFF" stroke="#526B80" stroke-width="2.5"/>
+<text x="508" y="1532" fill="#49647A" font-size="22" font-weight="400" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">0 或多条</text>
+<text x="784" y="1532" fill="#49647A" font-size="22" font-weight="400" text-anchor="start" font-family="Arial,Microsoft YaHei,SimHei,sans-serif">从双竖线端读向圆圈端。连线交叉处没有连接。</text>
+</svg>
